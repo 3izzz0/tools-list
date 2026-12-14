@@ -1,5 +1,38 @@
 [
  {
+  "id": "four-agents",
+  "name": "Dots ولا Muse ولا Grok Bot ولا MausBot؟",
+  "category": "ai",
+  "free": true,
+  "date": "2026-12-14",
+  "video": "7719181196193795336",
+  "summary": "أربع مساعدين يشتغلون عنك، وكل واحد له شغله. Muse فيه استخدام مجاني ويفهم عربي، وDots داخل ChatGPT Plus، وGrok Bot فريق مساعدين باشتراك مدفوع، وMausBot برنامجه مجاني ومفتوح المصدر بس يحتاج اشتراكك في Claude أو ChatGPT. جرّبنا Muse بنفسنا، وMausBot وGrok Bot من مواقعهم الرسمية.",
+  "steps": [
+   "ما تبي تدفع؟ ابدأ بـ Muse، وتأكد من نتايجه بنفسك.",
+   "عندك ChatGPT Plus؟ افتح chatgpt.com/dots من المتصفح في الكمبيوتر.",
+   "تبي فريق مساعدين يسلّمون الشغل لبعض؟ شوف Grok Bot.",
+   "تفهم في التقنية؟ نزّل MausBot على جهازك، ولا تعطيه صلاحية ملفاتك إلا إذا تحتاج."
+  ],
+  "links": [
+   {
+    "label": "افتح Muse",
+    "url": "https://muse.ai/"
+   },
+   {
+    "label": "افتح Dots",
+    "url": "https://chatgpt.com/dots"
+   },
+   {
+    "label": "عن Grok Bot",
+    "url": "https://docs.grok.com/grok-bot/overview"
+   },
+   {
+    "label": "موقع MausBot",
+    "url": "https://mausbot.com/"
+   }
+  ]
+ },
+ {
   "id": "synthid",
   "name": "SynthID Detector",
   "category": "ai",
