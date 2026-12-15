@@ -1,0 +1,15 @@
+{
+  "level": 1,
+  "use": "personal",
+  "core": "next prayer name, minutes until it, and today's five prayer times in Riyadh",
+  "asked": "",
+  "theme": false,
+  "build": "meds",
+  "things": ["mihrab arch", "sun path across the sky", "minaret", "crescent moon", "sundial shadow", "prayer timetable board"],
+  "ideas": [
+    {"name": "Mihrab arch", "body": "a pointed arch shape in deep teal holding the next prayer and the minutes left, on a sand ground", "holds": "arch holds next prayer name and countdown; rows of the five times beside it", "detail": "no ornament, no pattern, no mosque scene", "own": false, "ground": "#F4EFE6 #0F5C55 #1F2A2E #C9A45C / dark #12191A", "type": "default", "rows": "prayer name left, time right, next one bold in teal", "fit": 4, "calm": false},
+    {"name": "Sun path", "body": "a thin arc from sunrise to sunset with five dots at each prayer's place in the day and a filled dot at now", "holds": "dot position on the arc is the time of day; hero text is minutes to next", "detail": "no sun rays, no sky gradient", "own": true, "ground": "#0E2A47 #F2C46D #E8EEF5 #5B7FA6 / dark #0B1E33", "type": "rounded", "rows": "five columns under the arc, name over time", "fit": 3, "calm": false},
+    {"name": "Day band", "body": "one horizontal band split in five segments between prayers, the current segment filled to now", "holds": "segment length is time between prayers, fill is time passed", "detail": "no labels inside segments", "own": false, "ground": "#FFFFFF #14532D #1C1C1E #D1D5DB / dark #111315", "type": "default", "rows": "time under each segment end", "fit": 3, "calm": false},
+    {"name": "Quiet timetable", "body": "white card, ink text, one green accent on the next prayer and its countdown", "holds": "big minutes count leads, five rows of name and time below", "detail": "no shapes besides the accent dot", "own": false, "ground": "#FFFFFF #1C1C1E #1E7B5A #8E8E93 / dark #000000", "type": "default", "rows": "name leading, time trailing, next row in green semibold", "fit": 5, "calm": true}
+  ]
+}
