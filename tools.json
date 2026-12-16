@@ -1,5 +1,37 @@
 [
  {
+  "id": "adobe-claude",
+  "name": "أدوبي داخل كلود | Adobe for Claude",
+  "category": "claude",
+  "free": true,
+  "date": "2026-12-16",
+  "summary": "ارفع صورتك وقل لكلود وش تبي تغيّر فيها باستخدام أدوبي، وبعدها اضبط الإضاءة والتباين والألوان بيدك جنب المحادثة. الإضافة متاحة حتى مع حساب كلود المجاني، وتسجيل الدخول بأدوبي يفتح مزايا إضافية.",
+  "steps": [
+   "افتح Claude من المتصفح أو تطبيق الكمبيوتر واختر Customize من القائمة الجانبية.",
+   "افتح Plugins وابحث عن Adobe وثبّت الإضافة.",
+   "من صفحة الإضافة افتح Connectors واضغط Connect وراجع الصلاحيات.",
+   "ارفع صورة غروب في المحادثة وجرّب الطلب اللي تحت.",
+   "افتح المحرّر جنب المحادثة، وإذا حسّيت الألوان قوية خفّف التشبّع من Saturation."
+  ],
+  "code": [
+   "استخدم Adobe لتعديل هالصورة. ارفع الإضاءة شوي وخلّ ألوان الغروب أدفى، وحافظ على تفاصيل السماء ولون المباني الطبيعي."
+  ],
+  "links": [
+   {
+    "label": "افتح Claude",
+    "url": "https://claude.ai/"
+   },
+   {
+    "label": "دليل التركيب من Adobe",
+    "url": "https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-claude.html"
+   },
+   {
+    "label": "تحديث المحرّر",
+    "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
+   }
+  ]
+ },
+ {
   "id": "skydive",
   "name": "Skydive من OpenAI",
   "category": "ai",
