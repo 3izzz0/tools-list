@@ -1,5 +1,26 @@
 [
  {
+  "id": "skydive",
+  "name": "Skydive من OpenAI",
+  "category": "ai",
+  "free": false,
+  "date": "2026-12-16",
+  "video": "7719760418855521554",
+  "summary": "ChatGPT يتحكم في الماك حقك وأنت تكلّمه: يضغط ويكتب ويتنقل بين البرامج، ويأشّر لك على الشاشة وين تضغط. للحين لمشتركين Pro وBusiness Premium، في تطبيق ChatGPT للماك بس، ومتاح في السعودية والخليج.",
+  "steps": [
+   "حدّث تطبيق ChatGPT للماك لآخر نسخة.",
+   "اضغط أيقونة Skydive تحت، جنب صورة حسابك.",
+   "قل له وش تبي بصوتك أو بالكتابة، وقاطعه متى ما تبي.",
+   "انتبه: ينحسب من حد استخدامك، مثلاً Pro 100 يعطيك 5 ساعات في الأسبوع."
+  ],
+  "links": [
+   {
+    "label": "صفحة Skydive من OpenAI",
+    "url": "https://openai.com/index/meet-skydive/"
+   }
+  ]
+ },
+ {
   "id": "claude-widgets",
   "name": "ويدجت Claude للجوال",
   "category": "claude",
