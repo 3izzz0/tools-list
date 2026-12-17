@@ -1,5 +1,45 @@
 [
  {
+  "id": "truecaller-unlist",
+  "name": "احذف رقمك من Truecaller",
+  "category": "tips",
+  "free": true,
+  "date": "2026-12-16",
+  "video": "7719582385980837138",
+  "summary": "تقدر تشيل رقمك من بحث Truecaller عشان ما يطلع اسمك للي يبحث عنه. انتبه: الحذف ما ينتعاد، وتخسر إظهار المتصل وحماية الإزعاج.",
+  "steps": [
+   "لو عندك حساب في Truecaller، عطّله أول من Privacy Center داخل التطبيق.",
+   "افتح صفحة إلغاء الإدراج الرسمية واكتب رقمك مع رمز الدولة.",
+   "أكّد الطلب، والحذف ياخذ لين 24 ساعة."
+  ],
+  "links": [
+   {
+    "label": "صفحة إلغاء الإدراج من Truecaller",
+    "url": "https://www.truecaller.com/unlisting"
+   }
+  ]
+ },
+ {
+  "id": "ios-273",
+  "name": "Siri AI في iOS 27.3",
+  "category": "ai",
+  "free": true,
+  "date": "2026-12-17",
+  "video": "7720338791612910866",
+  "summary": "تحديث iOS 27.3 خلّى Siri يرتّب الصور في ألبومات، وينقل الإيميلات لمجلدات، ويقرا صفحة Safari كاملة ويطلّع منها اللي تبي. للحين ما يدعم العربي.",
+  "steps": [
+   "حدّث الجوال من الإعدادات ← عام ← تحديث البرنامج.",
+   "خلّ لغة Siri ولغة الجوال English، وتأكد إن جوالك يدعم Apple Intelligence.",
+   "جرّب مثلاً: Organize my photos from today into a new album."
+  ],
+  "links": [
+   {
+    "label": "إعلان أبل الرسمي",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+   }
+  ]
+ },
+ {
   "id": "adobe-claude",
   "name": "أدوبي داخل كلود | Adobe for Claude",
   "category": "claude",
