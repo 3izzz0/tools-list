@@ -1,5 +1,34 @@
 [
  {
+  "id": "chatgpt-live-camera",
+  "name": "ChatGPT يشوف بالكاميرا ويكلمك مباشرة",
+  "category": "ai",
+  "free": false,
+  "date": "2026-12-20",
+  "video": "7721345655616163079",
+  "summary": "تحديث GPT Live يخلي ChatGPT يسمع ويشوف ويتكلم مع بعض: يمشي معك خطوة خطوة، ويترجم المنيو، ويشوف شاشة جوالك. الكاميرا ومشاركة الشاشة لمشتركين Plus وفوق، وFree وGo صوت بس. المعلومات من OpenAI، ما جربناه بأنفسنا.",
+  "steps": [
+   "افتح تطبيق ChatGPT في جوالك وابدأ محادثة صوتية.",
+   "اضغط علامة الفيديو فوق على اليمين ووجّه الكاميرا على اللي تبي تسأل عنه.",
+   "تقدر تشاركه شاشة جوالك وتسأله عن أي إعداد.",
+   "ممكن يغلط في الكتابة الصغيرة والحركة السريعة، فلا تعتمد عليه في شي خطير."
+  ],
+  "links": [
+   {
+    "label": "ChatGPT",
+    "url": "https://chatgpt.com/"
+   },
+   {
+    "label": "إعلان OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   },
+   {
+    "label": "ملاحظات التحديث",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   }
+  ]
+ },
+ {
   "id": "google-vids",
   "name": "Google Vids: لين 25 فيديو مجاناً بالذكاء الاصطناعي",
   "category": "ai",
