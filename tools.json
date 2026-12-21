@@ -1,5 +1,30 @@
 [
  {
+  "id": "gemini-live-agent",
+  "name": "Gemini Live صار يشتغل عنك",
+  "category": "ai",
+  "free": true,
+  "date": "2026-12-21",
+  "video": "7721722327808970002",
+  "summary": "أكبر تحديث لـ Gemini Live: تعطيه كذا طلب وأنت تكلّمه، يرتّب اللي يشوفه بالكاميرا في جدول Google Sheets، ويكمّل الشغل حتى لو سكّرت وقفلت جوالك ويرسل لك تنبيه. ببلاش على الآيفون والأندرويد، ويستأذنك قبل الإيميل أو تعديل المواعيد. تبويب Agent للحين مو في الخليج. المعلومات من Google، ما جربناه بأنفسنا.",
+  "steps": [
+   "افتح تطبيق Gemini في جوالك.",
+   "اضغط زر Live وابدأ تكلّمه.",
+   "عطه مهامك، أو وجّه الكاميرا على أغراضك ويرتّبها لك في جدول.",
+   "تقدر تقفل جوالك، وهو يرسل لك تنبيه إذا خلص."
+  ],
+  "links": [
+   {
+    "label": "Gemini",
+    "url": "https://gemini.google.com/"
+   },
+   {
+    "label": "إعلان Google",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+   }
+  ]
+ },
+ {
   "id": "chatgpt-live-camera",
   "name": "ChatGPT يشوف بالكاميرا ويكلمك مباشرة",
   "category": "ai",
