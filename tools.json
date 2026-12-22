@@ -1,5 +1,55 @@
 [
  {
+  "id": "muse-network",
+  "name": "Muse Network: مساعدك يكلّم مساعد صاحبك",
+  "category": "ai",
+  "free": true,
+  "date": "2026-12-22",
+  "video": "7722095755179216136",
+  "summary": "ميزة من Meta تخلي مساعد Muse حقك يكلّم مساعد صاحبك: يقارنون الجداول وينسّقون المواعيد، وأنت تشوف المحادثة وتختار وش ينشارك. تطبيق Muse مجاني، وسعر الميزة نفسها ما انذكر. المعلومات من Meta، ما جربناها بأنفسنا.",
+  "steps": [
+   "افتح Muse وروح لتبويب Network من القائمة الجانبية.",
+   "أرسل دعوة للي تبي تضيفه، ولازم يكون عنده Muse ويقبلها.",
+   "اختر مين يتشارك معه ووش يقدر يشوف.",
+   "اطلب من Muse ينسّق الموعد وتابع المحادثة."
+  ],
+  "links": [
+   {
+    "label": "Muse",
+    "url": "https://muse.ai/"
+   },
+   {
+    "label": "إعلان Meta",
+    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+   }
+  ]
+ },
+ {
+  "id": "claude-3d-builds",
+  "name": "Claude 3D Builds: مجسّم من جملة",
+  "category": "claude",
+  "free": false,
+  "date": "2026-12-22",
+  "video": "7722095189816347922",
+  "summary": "تكتب وش تبي وClaude يبني لك مجسّم ثلاثي الأبعاد تحرّكه وتجرّبه، وتنزّل ملفات للطباعة أو قوالب للقص. تجريبي ولمشتركين Pro وMax وUltra. المعلومات من Anthropic، ما جربناه بأنفسنا.",
+  "steps": [
+   "فعّل خيار Create and edit files من Settings ثم Capabilities.",
+   "اكتب وصف الشي اللي تبيه، أو أرفق صورة أو رسمة.",
+   "انتظر أول تصميم (ياخذ عدة دقايق) وجرّبه وعدّل عليه.",
+   "نزّل الملف بصيغة 3MF أو STL أو STEP."
+  ],
+  "links": [
+   {
+    "label": "إعلان Anthropic",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "label": "صفحة المساعدة",
+    "url": "https://support.claude.com/en/articles/19151300"
+   }
+  ]
+ },
+ {
   "id": "gemini-live-agent",
   "name": "Gemini Live صار يشتغل عنك",
   "category": "ai",
