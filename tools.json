@@ -1,5 +1,30 @@
 [
   {
+    "id": "claude-quick-write",
+    "name": "quick write في Claude: تكلّم ويكتب",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-24",
+    "video": "7722903355546144007",
+    "summary": "ميزة تجريبية في تطبيق Claude للكمبيوتر: تضغط زر وتتكلم، وينكتب كلامك في أي برنامج تقريباً. اللغات غير الإنجليزية لسا تجريبية.",
+    "steps": [
+      "حدّث تطبيق Claude على الكمبيوتر",
+      "من الإعدادات ← Desktop app ← Quick write فعّل Dictate anywhere",
+      "حط المؤشر وين تبي، واضغط مطوّل على Right Command (ماك) أو Right Ctrl (ويندوز) وتكلم",
+      "راجع النص قبل ترسله"
+    ],
+    "links": [
+      {
+        "label": "إعلان Claude",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      {
+        "label": "طريقة التشغيل",
+        "url": "https://support.claude.com/en/articles/18981055"
+      }
+    ]
+  },
+  {
     "id": "whatsapp-password",
     "name": "كلمة سر WhatsApp",
     "category": "tips",
