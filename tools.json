@@ -1,5 +1,33 @@
 [
   {
+    "id": "adobe-free",
+    "name": "ArtCraft: بدائل Adobe المجانية",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-25",
+    "video": "7723089996323851538",
+    "summary": "١٨ برنامج مجاني ومفتوح المصدر، منها PhotoCraft بدل Photoshop وPdfCraft بدل Acrobat. للحين نسخ تجريبية، زينة للتجربة والشغل الخفيف.",
+    "steps": [
+      "ادخل getartcraft.com واختر البرنامج اللي يناسبك",
+      "حمّل نسخة Windows أو Mac",
+      "خل عندك نسخة من ملفك قبل تعدّل عليه"
+    ],
+    "links": [
+      {
+        "label": "الموقع الرسمي",
+        "url": "https://getartcraft.com/apps"
+      },
+      {
+        "label": "PhotoCraft على GitHub",
+        "url": "https://github.com/storytold/photocraft"
+      },
+      {
+        "label": "PdfCraft على GitHub",
+        "url": "https://github.com/storytold/pdfcraft"
+      }
+    ]
+  },
+  {
     "id": "claude-quick-write",
     "name": "quick write في Claude: تكلّم ويكتب",
     "category": "claude",
