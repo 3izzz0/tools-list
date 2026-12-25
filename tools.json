@@ -1,1366 +1,1387 @@
 [
- {
-  "id": "claude-3-connectors",
-  "name": "٣ إضافات لـ Claude: Spotify وBooking وGoogle Calendar",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-25",
-  "video": "7723200875421797650",
-  "summary": "تربط تطبيقاتك بـ Claude بدون أي كود: يقترح لك أغاني، ويدوّر لك فندق، ويحط مواعيدك. بلاي ليست من وصف المزاج لمشتركي Spotify Premium، والحجز تكمّله في موقع Booking.",
-  "steps": [
-   "اضغط علامة + جنب خانة الكتابة في Claude",
-   "اختر Connectors",
-   "دوّر اسم التطبيق واضغط ربط",
-   "اطلب منه اللي تبي بكلامك العادي"
-  ],
-  "links": [
-   {
-    "label": "إعلان Claude",
-    "url": "https://claude.com/resources/articles/connectors-for-everyday-life"
-   },
-   {
-    "label": "Spotify داخل Claude",
-    "url": "https://newsroom.spotify.com/2026-04-23/claude-integration/"
-   },
-   {
-    "label": "Booking.com داخل Claude",
-    "url": "https://developers.booking.com/mcp/booking-connector/about"
-   },
-   {
-    "label": "Google Calendar",
-    "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
-   }
-  ]
- },
- {
-  "id": "adobe-free",
-  "name": "ArtCraft: بدائل Adobe المجانية",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-25",
-  "video": "7723089996323851538",
-  "summary": "١٨ برنامج مجاني ومفتوح المصدر، منها PhotoCraft بدل Photoshop وPdfCraft بدل Acrobat. للحين نسخ تجريبية، زينة للتجربة والشغل الخفيف.",
-  "steps": [
-   "ادخل getartcraft.com واختر البرنامج اللي يناسبك",
-   "حمّل نسخة Windows أو Mac",
-   "خل عندك نسخة من ملفك قبل تعدّل عليه"
-  ],
-  "links": [
-   {
-    "label": "الموقع الرسمي",
-    "url": "https://getartcraft.com/apps"
-   },
-   {
-    "label": "PhotoCraft على GitHub",
-    "url": "https://github.com/storytold/photocraft"
-   },
-   {
-    "label": "PdfCraft على GitHub",
-    "url": "https://github.com/storytold/pdfcraft"
-   }
-  ]
- },
- {
-  "id": "claude-quick-write",
-  "name": "quick write في Claude: تكلّم ويكتب",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-24",
-  "video": "7722903355546144007",
-  "summary": "ميزة تجريبية في تطبيق Claude للكمبيوتر: تضغط زر وتتكلم، وينكتب كلامك في أي برنامج تقريباً. اللغات غير الإنجليزية لسا تجريبية.",
-  "steps": [
-   "حدّث تطبيق Claude على الكمبيوتر",
-   "من الإعدادات ← Desktop app ← Quick write فعّل Dictate anywhere",
-   "حط المؤشر وين تبي، واضغط مطوّل على Right Command (ماك) أو Right Ctrl (ويندوز) وتكلم",
-   "راجع النص قبل ترسله"
-  ],
-  "links": [
-   {
-    "label": "إعلان Claude",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type"
-   },
-   {
-    "label": "طريقة التشغيل",
-    "url": "https://support.claude.com/en/articles/18981055"
-   }
-  ]
- },
- {
-  "id": "whatsapp-password",
-  "name": "كلمة سر WhatsApp",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-24",
-  "video": "7722766820549201159",
-  "summary": "التحقق بخطوتين في WhatsApp يترقّى من رمز ستة أرقام إلى كلمة سر، تدريجياً.",
-  "steps": [
-   "في الآيفون: أنت ← الحساب ← التحقق بخطوتين",
-   "أنشئ كلمة سر من ثمان خانات على الأقل، فيها حرف ورقم",
-   "أضف إيميلك عشان تقدر ترجع لحسابك",
-   "لا تعطي رمز التسجيل لأي أحد"
-  ],
-  "links": [
-   {
-    "label": "شرح واتساب الرسمي",
-    "url": "https://faq.whatsapp.com/1920866721452534/?locale=ar_AR"
-   }
-  ]
- },
- {
-  "id": "muse-network",
-  "name": "Muse Network: مساعدك يكلّم مساعد صاحبك",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-22",
-  "video": "7722095755179216136",
-  "summary": "ميزة من Meta تخلي مساعد Muse حقك يكلّم مساعد صاحبك: يقارنون الجداول وينسّقون المواعيد، وأنت تشوف المحادثة وتختار وش ينشارك. تطبيق Muse مجاني، وسعر الميزة نفسها ما انذكر. المعلومات من Meta، ما جربناها بأنفسنا.",
-  "steps": [
-   "افتح Muse وروح لتبويب Network من القائمة الجانبية.",
-   "أرسل دعوة للي تبي تضيفه، ولازم يكون عنده Muse ويقبلها.",
-   "اختر مين يتشارك معه ووش يقدر يشوف.",
-   "اطلب من Muse ينسّق الموعد وتابع المحادثة."
-  ],
-  "links": [
-   {
-    "label": "Muse",
-    "url": "https://muse.ai/"
-   },
-   {
-    "label": "إعلان Meta",
-    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
-   }
-  ]
- },
- {
-  "id": "claude-3d-builds",
-  "name": "Claude 3D Builds: مجسّم من جملة",
-  "category": "claude",
-  "free": false,
-  "date": "2026-12-22",
-  "video": "7722095189816347922",
-  "summary": "تكتب وش تبي وClaude يبني لك مجسّم ثلاثي الأبعاد تحرّكه وتجرّبه، وتنزّل ملفات للطباعة أو قوالب للقص. تجريبي ولمشتركين Pro وMax وUltra. المعلومات من Anthropic، ما جربناه بأنفسنا.",
-  "steps": [
-   "فعّل خيار Create and edit files من Settings ثم Capabilities.",
-   "اكتب وصف الشي اللي تبيه، أو أرفق صورة أو رسمة.",
-   "انتظر أول تصميم (ياخذ عدة دقايق) وجرّبه وعدّل عليه.",
-   "نزّل الملف بصيغة 3MF أو STL أو STEP."
-  ],
-  "links": [
-   {
-    "label": "إعلان Anthropic",
-    "url": "https://claude.com/resources/articles/claude-3d-builds"
-   },
-   {
-    "label": "صفحة المساعدة",
-    "url": "https://support.claude.com/en/articles/19151300"
-   }
-  ]
- },
- {
-  "id": "gemini-live-agent",
-  "name": "Gemini Live صار يشتغل عنك",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-21",
-  "video": "7721722327808970002",
-  "summary": "أكبر تحديث لـ Gemini Live: تعطيه كذا طلب وأنت تكلّمه، يرتّب اللي يشوفه بالكاميرا في جدول Google Sheets، ويكمّل الشغل حتى لو سكّرت وقفلت جوالك ويرسل لك تنبيه. ببلاش على الآيفون والأندرويد، ويستأذنك قبل الإيميل أو تعديل المواعيد. تبويب Agent للحين مو في الخليج. المعلومات من Google، ما جربناه بأنفسنا.",
-  "steps": [
-   "افتح تطبيق Gemini في جوالك.",
-   "اضغط زر Live وابدأ تكلّمه.",
-   "عطه مهامك، أو وجّه الكاميرا على أغراضك ويرتّبها لك في جدول.",
-   "تقدر تقفل جوالك، وهو يرسل لك تنبيه إذا خلص."
-  ],
-  "links": [
-   {
-    "label": "Gemini",
-    "url": "https://gemini.google.com/"
-   },
-   {
-    "label": "إعلان Google",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
-   }
-  ]
- },
- {
-  "id": "chatgpt-live-camera",
-  "name": "ChatGPT يشوف بالكاميرا ويكلمك مباشرة",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-20",
-  "video": "7721345655616163079",
-  "summary": "تحديث GPT Live يخلي ChatGPT يسمع ويشوف ويتكلم مع بعض: يمشي معك خطوة خطوة، ويترجم المنيو، ويشوف شاشة جوالك. الكاميرا ومشاركة الشاشة لمشتركين Plus وفوق، وFree وGo صوت بس. المعلومات من OpenAI، ما جربناه بأنفسنا.",
-  "steps": [
-   "افتح تطبيق ChatGPT في جوالك وابدأ محادثة صوتية.",
-   "اضغط علامة الفيديو فوق على اليمين ووجّه الكاميرا على اللي تبي تسأل عنه.",
-   "تقدر تشاركه شاشة جوالك وتسأله عن أي إعداد.",
-   "ممكن يغلط في الكتابة الصغيرة والحركة السريعة، فلا تعتمد عليه في شي خطير."
-  ],
-  "links": [
-   {
-    "label": "ChatGPT",
-    "url": "https://chatgpt.com/"
-   },
-   {
-    "label": "إعلان OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-   },
-   {
-    "label": "ملاحظات التحديث",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-   }
-  ]
- },
- {
-  "id": "google-vids",
-  "name": "Google Vids: لين 25 فيديو مجاناً بالذكاء الاصطناعي",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-19",
-  "video": "7721024098331168008",
-  "summary": "تكتب جملة بالعربي ويطلع لك فيديو مع صوته. العرض لين 31 يناير 2027، والحسبة بالثواني: حسابنا المجاني طلع له 250 ثانية، يعني 25 فيديو كل واحد 10 ثواني.",
-  "steps": [
-   "افتح vids.new من الكمبيوتر وادخل بحساب Google العادي.",
-   "اختار «إنشاء فيديوهات بالذكاء الاصطناعي» واكتب وصف الفيديو بالعربي.",
-   "حدد عمودي أو أفقي ومدة الفيديو. كل ما طوّلته قل العدد.",
-   "إذا عجبك اضغط «إدراج» عشان ما يضيع، وبعدها نزّله MP4 من قائمة ملف."
-  ],
-  "links": [
-   {
-    "label": "Google Vids",
-    "url": "https://vids.new"
-   },
-   {
-    "label": "إعلان Google عن العرض",
-    "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
-   }
-  ]
- },
- {
-  "id": "snap-brila",
-  "name": "Snap يسوي لك موقع من فيديو جوال",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-19",
-  "video": "7720993120502041857",
-  "summary": "تصوّر محلك بالجوال وتتكلم عنه، ويطلّع لك موقع كامل بالعربي مجاناً وبدون حساب. جربناه بفيديو ثلاثين ثانية، وطلع الموقع بأقل من دقيقتين والأسعار صح.",
-  "steps": [
-   "ادخل على snap.brila.ai من جوالك.",
-   "صوّر المحل وقل اسمه والأسعار وأوقات الدوام. الموقع ينزل عام، فلا تصوّر شي خاص.",
-   "بعد ما يطلع الموقع، اكتب له أي تعديل تبيه، مثل: خل اللاتيه بخمسة عشر ريال.",
-   "تبي تحذفه؟ احذفه من نفس المتصفح اللي سويته فيه."
-  ],
-  "links": [
-   {
-    "label": "موقع Snap",
-    "url": "https://snap.brila.ai/"
-   },
-   {
-    "label": "الخصوصية والحذف",
-    "url": "https://snap.brila.ai/privacy"
-   }
-  ]
- },
- {
-  "id": "muse-photo-film",
-  "name": "Muse يسوي لك فيلم كامل من صورة وحدة",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-18",
-  "video": "7720658362781715730",
-  "summary": "ترفع صورتك في Muse وتكتب له وين تبي تروح، ويطلّع لك فيلم أنت بطله، بالصوت والتعليق. جربناه وطلع فيلم أربعة وأربعين ثانية من صورة وحدة وطلب واحد.",
-  "steps": [
-   "ادخل على muse.ai وسجّل دخولك.",
-   "ارفع صورة وحدة لك.",
-   "اكتب له القصة: وين تبدأ وين تنتقل، مثل: غابة، بعدين عالم الديناصورات، بعدين عالم الذكاء الاصطناعي."
-  ],
-  "links": [
-   {
-    "label": "موقع Muse",
-    "url": "https://muse.ai"
-   }
-  ]
- },
- {
-  "id": "muse-video-2",
-  "name": "Muse Video 2 يسوي فيديو يتكلم خليجي",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-18",
-  "video": "7720515573188168967",
-  "summary": "موديل الفيديو الجديد في Muse من Meta: تكتب له وش تبي يقول الشخص، ويطلّع لك مقطع لين ثلاثين ثانية مع الصوت. جربناه بالخليجي وطلع الكلام بالضبط.",
-  "steps": [
-   "ادخل على muse.ai وسجّل دخولك.",
-   "اكتب له: سوّ لي فيديو بموديل Muse Video 2، ووصف الشخص والمكان.",
-   "حط الجملة اللي تبيه يقولها بين علامتي تنصيص، وقل له اللهجة."
-  ],
-  "links": [
-   {
-    "label": "موقع Muse",
-    "url": "https://muse.ai"
-   }
-  ]
- },
- {
-  "id": "ios-273",
-  "name": "Siri AI في iOS 27.3",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-17",
-  "video": "7720338791612910866",
-  "summary": "تحديث iOS 27.3 خلّى Siri يرتّب الصور في ألبومات، وينقل الإيميلات لمجلدات، ويقرا صفحة Safari كاملة ويطلّع منها اللي تبي. للحين ما يدعم العربي.",
-  "steps": [
-   "حدّث الجوال من الإعدادات ← عام ← تحديث البرنامج.",
-   "خلّ لغة Siri ولغة الجوال English، وتأكد إن جوالك يدعم Apple Intelligence.",
-   "جرّب مثلاً: Organize my photos from today into a new album."
-  ],
-  "links": [
-   {
-    "label": "إعلان أبل الرسمي",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
-   }
-  ]
- },
- {
-  "id": "truecaller-unlist",
-  "name": "احذف رقمك من Truecaller",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-16",
-  "video": "7719582385980837138",
-  "summary": "تقدر تشيل رقمك من بحث Truecaller عشان ما يطلع اسمك للي يبحث عنه. انتبه: الحذف ما ينتعاد، وتخسر إظهار المتصل وحماية الإزعاج.",
-  "steps": [
-   "لو عندك حساب في Truecaller، عطّله أول من Privacy Center داخل التطبيق.",
-   "افتح صفحة إلغاء الإدراج الرسمية واكتب رقمك مع رمز الدولة.",
-   "أكّد الطلب، والحذف ياخذ لين 24 ساعة."
-  ],
-  "links": [
-   {
-    "label": "صفحة إلغاء الإدراج من Truecaller",
-    "url": "https://www.truecaller.com/unlisting"
-   }
-  ]
- },
- {
-  "id": "adobe-claude",
-  "name": "أدوبي داخل كلود | Adobe for Claude",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-16",
-  "summary": "ارفع صورتك وقل لكلود وش تبي تغيّر فيها باستخدام أدوبي، وبعدها اضبط الإضاءة والتباين والألوان بيدك جنب المحادثة. الإضافة متاحة حتى مع حساب كلود المجاني، وتسجيل الدخول بأدوبي يفتح مزايا إضافية.",
-  "steps": [
-   "افتح Claude من المتصفح أو تطبيق الكمبيوتر واختر Customize من القائمة الجانبية.",
-   "افتح Plugins وابحث عن Adobe وثبّت الإضافة.",
-   "من صفحة الإضافة افتح Connectors واضغط Connect وراجع الصلاحيات.",
-   "ارفع صورة غروب في المحادثة وجرّب الطلب اللي تحت.",
-   "افتح المحرّر جنب المحادثة، وإذا حسّيت الألوان قوية خفّف التشبّع من Saturation."
-  ],
-  "code": [
-   "استخدم Adobe لتعديل هالصورة. ارفع الإضاءة شوي وخلّ ألوان الغروب أدفى، وحافظ على تفاصيل السماء ولون المباني الطبيعي."
-  ],
-  "links": [
-   {
-    "label": "افتح Claude",
-    "url": "https://claude.ai/"
-   },
-   {
-    "label": "دليل التركيب من Adobe",
-    "url": "https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-claude.html"
-   },
-   {
-    "label": "تحديث المحرّر",
-    "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
-   }
-  ]
- },
- {
-  "id": "skydive",
-  "name": "Skydive من OpenAI",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-16",
-  "video": "7719760418855521554",
-  "summary": "ChatGPT يتحكم في الماك حقك وأنت تكلّمه: يضغط ويكتب ويتنقل بين البرامج، ويأشّر لك على الشاشة وين تضغط. للحين لمشتركين Pro وBusiness Premium، في تطبيق ChatGPT للماك بس، ومتاح في السعودية والخليج.",
-  "steps": [
-   "حدّث تطبيق ChatGPT للماك لآخر نسخة.",
-   "اضغط أيقونة Skydive تحت، جنب صورة حسابك.",
-   "قل له وش تبي بصوتك أو بالكتابة، وقاطعه متى ما تبي.",
-   "انتبه: ينحسب من حد استخدامك، مثلاً Pro 100 يعطيك 5 ساعات في الأسبوع."
-  ],
-  "links": [
-   {
-    "label": "صفحة Skydive من OpenAI",
-    "url": "https://openai.com/index/meet-skydive/"
-   }
-  ]
- },
- {
-  "id": "claude-widgets",
-  "name": "ويدجت Claude للجوال",
-  "category": "claude",
-  "free": false,
-  "date": "2026-12-15",
-  "video": "7719504864635669778",
-  "summary": "Claude يسوي لك ويدجت للشاشة الرئيسية بجملة وحدة. جرّبنا ويدجت مواقيت الصلاة مع عدّاد للصلاة الجاية، وعدّاد تنازلي لرمضان. الميزة تجريبية في Pro وMax وUltra، وتحتاج iOS 26.4 أو أحدث، أو Android 12 أو أحدث.",
-  "steps": [
-   "حدّث تطبيق Claude، وافتح تبويب الكود واطلب الويدجت بجملة وحدة.",
-   "اضغط مطوّل على الشاشة الرئيسية، واختر تعديل، بعدها إضافة أداة، واختر Claude.",
-   "الويدجت يتحدّث كل 15 إلى 60 دقيقة، ويحسب من حد استخدامك.",
-   "قارن المواقيت بتطبيق تثق فيه، لأنها ممكن تختلف دقيقة أو دقيقتين."
-  ],
-  "links": [
-   {
-    "label": "شرح الويدجت من Claude",
-    "url": "https://claude.com/resources/articles/make-widgets"
-   }
-  ]
- },
- {
-  "id": "muse-whatsapp",
-  "name": "Muse داخل WhatsApp",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-15",
-  "video": "7719490898974838023",
-  "summary": "جرّبنا Muse من Meta داخل الواتساب: ذكّرنا بموعد، وجاب أسعار مبدئية مع روابط المتاجر، وحمّل مقطع تيك توك بدون علامة مائية مرة ورفض مقطع ثاني. مجاني بحد استخدام أسبوعي.",
-  "steps": [
-   "نزّل تطبيق Muse، وادخل على الإعدادات، واربطه بالواتساب.",
-   "اكتب له طلبك في محادثته: تذكير، سعر، أو رابط مقطع.",
-   "لا تعتمد على أول سعر يعطيك، وتأكد من المتجر بنفسك.",
-   "حمّل مقاطعك أنت، أو مقاطع عطوك أصحابها إذن."
-  ],
-  "links": [
-   {
-    "label": "صفحة Muse من Meta",
-    "url": "https://ai.meta.com/muse/"
-   }
-  ]
- },
- {
-  "id": "four-agents",
-  "name": "Dots ولا Muse ولا Grok Bot ولا MausBot؟",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-14",
-  "video": "7719181196193795336",
-  "summary": "أربع مساعدين يشتغلون عنك، وكل واحد له شغله. Muse فيه استخدام مجاني ويفهم عربي، وDots داخل ChatGPT Plus، وGrok Bot فريق مساعدين باشتراك مدفوع، وMausBot برنامجه مجاني ومفتوح المصدر بس يحتاج اشتراكك في Claude أو ChatGPT. جرّبنا Muse بنفسنا، وMausBot وGrok Bot من مواقعهم الرسمية.",
-  "steps": [
-   "ما تبي تدفع؟ ابدأ بـ Muse، وتأكد من نتايجه بنفسك.",
-   "عندك ChatGPT Plus؟ افتح chatgpt.com/dots من المتصفح في الكمبيوتر.",
-   "تبي فريق مساعدين يسلّمون الشغل لبعض؟ شوف Grok Bot.",
-   "تفهم في التقنية؟ نزّل MausBot على جهازك، ولا تعطيه صلاحية ملفاتك إلا إذا تحتاج."
-  ],
-  "links": [
-   {
-    "label": "افتح Muse",
-    "url": "https://muse.ai/"
-   },
-   {
-    "label": "افتح Dots",
-    "url": "https://chatgpt.com/dots"
-   },
-   {
-    "label": "عن Grok Bot",
-    "url": "https://docs.grok.com/grok-bot/overview"
-   },
-   {
-    "label": "موقع MausBot",
-    "url": "https://mausbot.com/"
-   }
-  ]
- },
- {
-  "id": "synthid",
-  "name": "SynthID Detector",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-14",
-  "video": "7719130484294438151",
-  "summary": "موقع من Google يكشف العلامة المخفية في الصور والفيديو والصوت المسوّى بأدوات Google وشركائها مثل OpenAI وApple. جرّبناه: كشف صورة من Gemini، وما كشف صوت ذكاء اصطناعي من شركة ثانية، فإذا ما لقى علامة ما يعني إن الملف حقيقي.",
-  "steps": [
-   "ادخل على synthid.com وسجّل بحساب Google.",
-   "ارفع الصورة أو الفيديو أو الصوت.",
-   "إذا قال detected فالملف مسوّى أو معدّل بأداة تدعمه.",
-   "إذا قال not detected لا تعتبره دليل إن الملف حقيقي."
-  ],
-  "links": [
-   {
-    "label": "افتح SynthID Detector",
-    "url": "https://synthid.com/"
-   }
-  ]
- },
- {
-  "id": "muse",
-  "name": "Muse من Meta",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-13",
-  "video": "7718758147174845703",
-  "summary": "مساعد من Meta وصل الخليج ويفهم عربي، وعنده متصفح خاص يفتح المواقع ويدوّر بدالك. جرّبته على أرخص سعر AirPods Pro 3 في السعودية: الأسعار الثلاثة طلعت صح، بس غلط وقال ما لقاها في جرير وهي موجودة. فيه استخدام مجاني بحدود، ولعمر 18 وفوق.",
-  "steps": [
-   "ادخل على muse.ai أو نزّل التطبيق، وسجّل دخولك.",
-   "افتح الإعدادات ثم Data controls، وقفّل خيار التدريب على محادثاتك، لأنه مفتوح من البداية.",
-   "اكتب طلبك بالعربي، وقل له لا يشتري شي.",
-   "تأكد من النتيجة بنفسك، ولا تربط بطاقتك ولا إيميلك إلا إذا تحتاجهم."
-  ],
-  "links": [
-   {
-    "label": "افتح Muse",
-    "url": "https://muse.ai/"
-   },
-   {
-    "label": "تطبيق الآيفون",
-    "url": "https://apps.apple.com/sa/app/id6760173601"
-   }
-  ]
- },
- {
-  "id": "claude-for-excel",
-  "name": "Claude داخل Excel",
-  "category": "claude",
-  "free": false,
-  "date": "2026-12-12",
-  "video": "7718481132400020754",
-  "summary": "إضافة رسمية تفتح Claude على جنب ملفك في Excel: يشرح المعادلات، ويلقى سبب الخطأ، ويغيّر الأرقام والمعادلات مكانها. تحتاج اشتراك Pro وفوق، وما تدعم الآيباد ولا Excel 2019 ولا الماكرو.",
-  "steps": [
-   "من متجر Microsoft ثبّت «Claude for Microsoft 365» (زر Get it now).",
-   "افتح Excel: في ويندوز Home ثم Add-ins، وفي ماك Tools ثم Add-ins.",
-   "شغّل Claude وسجّل دخولك.",
-   "اشتغل على نسخة من ملفك، وراجع الأرقام بنفسك."
-  ],
-  "links": [
-   {
-    "label": "ثبّت الإضافة",
-    "url": "https://marketplace.microsoft.com/en-us/product/office/WA200010725"
-   },
-   {
-    "label": "الشرح الرسمي",
-    "url": "https://claude.com/docs/office-agents/excel"
-   }
-  ]
- },
- {
-  "id": "agents-compare",
-  "name": "Dots ولا Duet ولا Hermes؟ أي مساعد يناسبك",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-12",
-  "video": "7718461780879592722",
-  "summary": "مقارنة بين أربع مساعدين يشتغلون عنك. Dots الأسرع، وClaude Duet للإيميلات والمواعيد، وHermes مجاني ويبي خبرة تقنية، وAutopilot للشركات بس. أرقام السرعة والأخبار من اختبار AIMultiple (نوفمبر 2026) على باقات أغلى من Plus وPro، وAutopilot ما دخل الاختبار.",
-  "steps": [
-   "تدفع على ChatGPT Plus؟ جرّب Dots.",
-   "تدفع على Claude Pro؟ جرّب Claude Duet.",
-   "ما تدفع وتفهم في التقنية؟ ابدأ بـ Hermes، وانتبه: يقدر يشغّل أوامر على جهازك."
-  ],
-  "links": [
-   {
-    "label": "طريقة تشغيل Dots",
-    "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
-   },
-   {
-    "label": "صفحة Claude Duet",
-    "url": "https://claude.com/product/claude-duet"
-   },
-   {
-    "label": "موقع Hermes Agent",
-    "url": "https://hermes-agent.nousresearch.com/"
-   },
-   {
-    "label": "اختبار AIMultiple",
-    "url": "https://aimultiple.com/always-on-agents"
-   }
-  ]
- },
- {
-  "id": "gemini-vs-chatgpt",
-  "name": "Gemini المجاني ضد ChatGPT المدفوع",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-12",
-  "video": "7718423646301211911",
-  "summary": "عطيت Gemini بحساب مجاني وGPT-6.3 Astra المدفوع نفس المقطع ونفس الأسئلة. الاثنين جابوا عدد القطط واللوحة وكلمات الأغنية صح. المجاني أسرع، والمدفوع انتبه للتصفيق والحركة المعكوسة. تجربة وحدة على مقطع واحد.",
-  "steps": [
-   "ادخل Gemini وسجّل دخولك بحساب Google (المجاني يكفي).",
-   "اضغط + واختر «الملفات» وارفع مقطعك.",
-   "اسأله عن اللي يصير في المقطع أو اللي ينسمع فيه."
-  ],
-  "links": [
-   {
-    "label": "افتح Gemini",
-    "url": "https://gemini.google.com"
-   },
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   }
-  ]
- },
- {
-  "id": "gpt-astra",
-  "name": "GPT-6.3 Astra: ChatGPT يشوف الفيديو ويسمعه",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-12",
-  "video": "7718408753908927762",
-  "summary": "نموذج Astra الجديد في ChatGPT يفهم الصوت والصورة مع بعض: جرّبته على مقطع قطط ترقص، فكتب كلمات الأغنية صح، وقرا اللوحة، وحدّد الحركة بالثانية، وعدّ القطط صح. متاح لمشتركي Plus وفوق.",
-  "steps": [
-   "ادخل ChatGPT بحساب Plus أو أعلى.",
-   "اختر GPT-6.3 Astra من قائمة النماذج.",
-   "ارفع المقطع واسأله اللي تبي عنه."
-  ],
-  "links": [
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   },
-   {
-    "label": "إعلان OpenAI عن Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-   }
-  ]
- },
- {
-  "id": "canva-cora",
-  "name": "Canva Cora: يصمّم مشروعك كامل من جملة",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-11",
-  "video": "7717995903298129204",
-  "summary": "Cora الجديد في Canva يسوّي لمشروعك هوية كاملة من جملة وحدة: بوستر افتتاح، منشورات انستقرام، ومنيو بالأسعار، وكلها تنعدّل بيدك. موجود حتى في الحساب المجاني.",
-  "steps": [
-   "ادخل Canva وسجّل دخول (الحساب المجاني يكفي).",
-   "اضغط على Cora.",
-   "اكتب فكرة مشروعك بجملة وحدة، وعدّل التصاميم اللي يطلّعها بيدك."
-  ],
-  "links": [
-   {
-    "label": "افتح Canva",
-    "url": "https://www.canva.com"
-   },
-   {
-    "label": "إعلان Canva عن Cora",
-    "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
-   }
-  ]
- },
- {
-  "id": "claude-duet",
-  "name": "Claude Duet: يشتغل عنك قبل ما تطلب",
-  "category": "claude",
-  "free": false,
-  "date": "2026-12-11",
-  "video": "7717987024443133191",
-  "summary": "مساعد من Claude يشيّك على إيميلك وتقويمك ويبدأ المهام بنفسه، مثل تنبيهك إن اشتراك بيتجدّد قبل ما ينسحب المبلغ. ما يرسل شي باسمك إلا بموافقتك.",
-  "steps": [
-   "افتح claude.ai/duet أو نزّل تطبيق Claude Duet (يحتاج اشتراك Pro أو أعلى).",
-   "وافق على الإعداد، واربط Gmail والتقويم إذا مو مربوطة.",
-   "اكتب له الأمر اللي تحت، وخلّه يكمّل بنفسه."
-  ],
-  "code": [
-   "شيّك على إيميلي في آخر أسبوع، وقل لي وش الأشياء المهمة اللي تحتاج مني رد أو إجراء، ورتّبها حسب الأهمية. لا ترسل شي."
-  ],
-  "links": [
-   {
-    "label": "افتح Claude Duet",
-    "url": "https://claude.ai/duet"
-   },
-   {
-    "label": "صفحة Claude Duet",
-    "url": "https://claude.com/product/claude-duet"
-   }
-  ]
- },
- {
-  "id": "claude-xray",
-  "name": "صوّر أي شي وClaude يفكّكه",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-10",
-  "video": "7717729026915257608",
-  "summary": "ترفع صورة جوال أو سيارة أو أي شي، وClaude يرسم لك رسم تفاعلي يوريك وش داخله: كل قطعة وش تسوي ومن وش مصنوعة.",
-  "steps": [
-   "افتح claude.ai أو تطبيق Claude (يشتغل حتى بالحساب المجاني).",
-   "ارفع صورة الشي اللي تبي تعرف وش داخله.",
-   "اكتب الأمر اللي تحت، وحرّك الرسم واضغط على القطع."
-  ],
-  "code": [
-   "فكّكه وارسمه رسم تفاعلي: وش داخله، وكل قطعة وش تسوي ومن وش مصنوعة"
-  ],
-  "links": [
-   {
-    "label": "افتح Claude",
-    "url": "https://claude.ai"
-   },
-   {
-    "label": "شرح الميزة من Anthropic",
-    "url": "https://claude.com/resources/articles/claude-builds-visuals"
-   }
-  ]
- },
- {
-  "id": "meta-ads-spy",
-  "name": "إعلانات منافسينك من مكتبة ميتا",
-  "category": "claude",
-  "free": false,
-  "date": "2026-12-10",
-  "video": "7717710768963128583",
-  "summary": "مكتبة إعلانات ميتا تعرض كل إعلانات منافسينك مجاناً، والإعلان اللي صار له شهور شغّال غالباً جايب فلوس. Claude يقراها ويكتب لك إعلانات بأسلوبها.",
-  "steps": [
-   "افتح Claude in Chrome (يحتاج اشتراك Claude المدفوع)",
-   "انسخ الأمر تحت، وغيّر المجال ورابط متجرك",
-   "Claude يفتح المكتبة ويقرا الإعلانات ويرتبها من الأقدم",
-   "يطلّع لك وش يتكرر ويكتب ٣ إعلانات بكلامك، مو نسخ"
-  ],
-  "code": [
-   "افتح https://www.facebook.com/ads/library واختر الدولة الكويت وابحث عن \"عطور\". اقرا أول ٣٠ إعلان نشط، ورتبها حسب أقدم تاريخ تشغيل (الإعلان اللي صار له شهور شغّال غالباً جايب نتيجة). طلّع لي: العروض المتكررة، الأسعار، طريقة الكلام، وزر الطلب الأكثر استخدام. بعدها اكتب لي ٣ إعلانات لمتجري <رابط متجرك> بنفس الأنماط، بكلامي أنا، بدون ما تنسخ نصهم."
-  ],
-  "links": [
-   {
-    "label": "مكتبة إعلانات ميتا",
-    "url": "https://www.facebook.com/ads/library"
-   },
-   {
-    "label": "Claude in Chrome",
-    "url": "https://claude.com/chrome"
-   }
-  ]
- },
- {
-  "id": "claude-explore",
-  "name": "Explore في Claude",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-10",
-  "video": "7717651945065876743",
-  "summary": "صفحة جديدة في كلود فيها أشياء سوّاها ناس بـ Claude: تتفرّج عليها بدون حساب، وتسوي نسختك من أي وحدة وتعدّل عليها.",
-  "steps": [
-   "افتح claude.ai/explore من الويب أو الكمبيوتر",
-   "اختر أي وحدة واضغط Open عشان تجربها",
-   "سجّل دخول واضغط Make your own عشان تصير لك نسختك",
-   "سوّاها ناس وAnthropic ما تتأكد منها، فلا تكتب فيها معلوماتك الخاصة"
-  ],
-  "links": [
-   {
-    "label": "صفحة Explore",
-    "url": "https://claude.ai/explore"
-   },
-   {
-    "label": "شرح Anthropic الرسمي",
-    "url": "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts"
-   }
-  ]
- },
- {
-  "id": "clean-your-phone",
-  "name": "مهارة Clean Your Phone",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-09",
-  "video": "7717352032495045896",
-  "summary": "مهارة مجانية لـ Claude Code: على الأندرويد تفحص التطبيقات وما تشيل شي إلا بموافقتك، وعلى الآيفون تمشي معك على إعدادات الخصوصية.",
-  "steps": [
-   "الإعدادات ← عام ← VPN وإدارة الأجهزة: أي ملف ما تعرفه لا تطنّشه",
-   "الخصوصية ← التتبّع: طفّ «السماح للتطبيقات بطلب التتبّع»",
-   "الخصوصية ← خدمات الموقع ← خدمات النظام ← المواقع المهمة",
-   "على الأندرويد: ركّب المهارة في Claude Code وخلّها تفحص جوالك"
-  ],
-  "links": [
-   {
-    "label": "المهارة على GitHub",
-    "url": "https://github.com/Mingo07-dev/Clean_your_phone"
-   }
-  ]
- },
- {
-  "id": "hermes-agent",
-  "name": "Hermes Agent",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-09",
-  "video": "7717329704323271943",
-  "summary": "مساعد ذكاء اصطناعي مجاني ومفتوح المصدر يشتغل على جهازك: يدوّر لك ويلخّص، ويتذكّرك ويتعلّم منك، وتكلّمه من Telegram أو WhatsApp.",
-  "steps": [
-   "نزّل التطبيق من الموقع الرسمي بس",
-   "سوّ حساب مجاني في Nous Portal عشان النموذج المجاني",
-   "لا تعطيه صلاحيات على جهازك وأنت مو فاهم وش يسوي"
-  ],
-  "links": [
-   {
-    "label": "الموقع الرسمي",
-    "url": "https://hermes-agent.nousresearch.com"
-   },
-   {
-    "label": "Nous Portal",
-    "url": "https://portal.nousresearch.com"
-   }
-  ]
- },
- {
-  "id": "nano-banana",
-  "name": "Nano Banana 3",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-09",
-  "video": "7717273591456304391",
-  "summary": "تعدّل شي واحد في صورتك والباقي ما يتحرك، وتقسم الصورة طبقات، وتطلّع ملصقات بخلفية شفافة.",
-  "steps": [
-   "افتح تطبيق Gemini أو الموقع",
-   "ارفع صورتك واضغط على الشي اللي تبي تعدله",
-   "اكتب التعديل، مثلاً: خلّه أحمر"
-  ],
-  "links": [
-   {
-    "label": "افتح Gemini",
-    "url": "https://gemini.google.com"
-   }
-  ]
- },
- {
-  "id": "motn",
-  "name": "Motn 2.0",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-08",
-  "video": "7716928647646448903",
-  "summary": "إعلان فيديو لمشروعك بدون مصمم: صور ومقاطع وموسيقى وصوت من داخل Claude أو ChatGPT.",
-  "steps": [
-   "اربط Motn بـ Claude أو ChatGPT، أو استخدمه من الموقع",
-   "اكتب طلبك: نوع الإعلان ومدته ومقاسه",
-   "عدّل أي جزء بدون ما تعيد من أول"
-  ],
-  "links": [
-   {
-    "label": "افتح Motn",
-    "url": "https://motn.ai"
-   }
-  ]
- },
- {
-  "id": "live-translate",
-  "name": "الترجمة الفورية في السماعة",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-08",
-  "video": "7716928321912704257",
-  "summary": "Google Translate يترجم لك كلام اللي قدامك بالعربي في أذنك، مع أي سماعة.",
-  "steps": [
-   "وصّل السماعة بجوالك",
-   "افتح Google Translate واضغط Live translate تحت",
-   "اختر Listening، وحدد لغة المتكلم والعربي"
-  ],
-  "links": [
-   {
-    "label": "حمّل Google Translate",
-    "url": "https://translate.google.com/intl/ar/about/"
-   }
-  ]
- },
- {
-  "id": "safari-notify",
-  "name": "تنبيه نزول السعر في Safari",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-07",
-  "video": "7716568146081074439",
-  "summary": "Safari في iOS 27 يراقب صفحة المنتج وينبهك إذا نزل السعر أو رجع متوفر.",
-  "steps": [
-   "افتح صفحة المنتج في Safari",
-   "اضغط زر القائمة في خانة الرابط",
-   "اختر Notify Me واكتب وش يراقب، مثلاً: Price drops below 300 SAR"
-  ],
-  "links": []
- },
- {
-  "id": "humain-voice",
-  "name": "HUMAIN Voice",
-  "category": "ai",
-  "free": true,
-  "date": "2026-12-07",
-  "video": "7716537640237010183",
-  "summary": "أول صوت ذكاء اصطناعي سعودي يتكلم باللهجة: نجدي وحجازي وخليجي.",
-  "steps": [
-   "ادخل الموقع، تجربه بدون تسجيل",
-   "اكتب النص واختر الصوت",
-   "الباقة المجانية فيها تقريباً ١٥ ألف حرف"
-  ],
-  "links": [
-   {
-    "label": "افتح HUMAIN Voice",
-    "url": "https://voice.humain.com"
-   }
-  ]
- },
- {
-  "id": "unity",
-  "name": "Unity مع Claude Code",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-06",
-  "video": "7716240598449130760",
-  "summary": "تسوي لعبتك بنفسك: Claude Code يكتبها داخل Unity بالطريقة الجديدة (Unity CLI).",
-  "steps": [
-   "حمّل Unity Hub، ويركّب Unity CLI بنفسه",
-   "افتح مشروعك في Unity وركّب حزمة Unity Pipeline",
-   "افتح Claude Code في مجلد المشروع واطلب لعبتك"
-  ],
-  "links": [
-   {
-    "label": "حمّل Unity",
-    "url": "https://unity.com/download"
-   },
-   {
-    "label": "الشرح الرسمي",
-    "url": "https://docs.unity.com/en-us/unity-cli"
-   }
-  ]
- },
- {
-  "id": "watch",
-  "name": "Watch: كلود يشوف الفيديو",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-06",
-  "video": "7716191774640803080",
-  "summary": "Claude يشوف أي فيديو من YouTube أو TikTok ويجاوبك عنه.",
-  "steps": [
-   "في Claude Code اكتب: /plugin marketplace add bradautomates/claude-video",
-   "بعدها: /plugin install watch@claude-video",
-   "استخدمه: /watch ورابط الفيديو وسؤالك"
-  ],
-  "code": [
-   "/plugin marketplace add bradautomates/claude-video",
-   "/plugin install watch@claude-video"
-  ],
-  "links": [
-   {
-    "label": "صفحة الأداة",
-    "url": "https://github.com/bradautomates/claude-video"
-   }
-  ]
- },
- {
-  "id": "cartoon",
-  "name": "أدوات الكرتون",
-  "category": "ai",
-  "free": false,
-  "date": "2026-12-06",
-  "video": "7716185394932485383",
-  "summary": "تسوي مقطع كرتوني بدون رسم: حركتك على شخصية كرتونية، أو مقطع كامل من فكرة.",
-  "steps": [
-   "Viggle: صوّر نفسك ويحط حركتك على أي شخصية",
-   "Flova: اكتب فكرتك أو ارفع صورة ويطلع مقطع كرتوني",
-   "حط علامة «محتوى ذكاء اصطناعي» قبل النشر"
-  ],
-  "links": [
-   {
-    "label": "Viggle",
-    "url": "https://viggle.ai"
-   },
-   {
-    "label": "Flova",
-    "url": "https://www.flova.ai/en/"
-   }
-  ]
- },
- {
-  "id": "tiktok-saver",
-  "name": "بوت تحميل تيك توك",
-  "category": "mine",
-  "free": true,
-  "date": "2026-12-04",
-  "video": "7715403469657623815",
-  "summary": "تحمّل مقاطع تيك توك بدون العلامة المائية من تيليقرام، بدون برامج.",
-  "steps": [
-   "انسخ رابط المقطع من تيك توك",
-   "أرسله للبوت في تيليقرام",
-   "حمّل الفيديو نظيف. للمحتوى المسموح بتنزيله فقط"
-  ],
-  "links": [
-   {
-    "label": "افتح البوت",
-    "url": "https://t.me/AZ_TikTokSaver_bot"
-   }
-  ]
- },
- {
-  "id": "whatsapp-schedule",
-  "name": "جدولة رسايل الواتساب",
-  "category": "tips",
-  "free": true,
-  "date": "2026-12-03",
-  "video": "7715041401146313992",
-  "summary": "تكتب الرسالة الحين وتوصل بالوقت اللي تبيه، حتى لو جوالك طافي.",
-  "steps": [
-   "اكتب رسالتك",
-   "اضغط مطوّل على زر الإرسال",
-   "اختر اليوم والساعة (لين ١٤ يوم). ما طلعت لك؟ حدّث واتساب"
-  ],
-  "links": []
- },
- {
-  "id": "canva-claude",
-  "name": "كانفا داخل كلود",
-  "category": "claude",
-  "free": true,
-  "date": "2026-12-01",
-  "video": "7714302070760672530",
-  "summary": "تطلب التصميم من كلود وتكمل عليه في كانفا بنفس الشاشة، حتى بالمجاني.",
-  "steps": [
-   "افتح كلود من الكمبيوتر",
-   "ادخل على الموصّلات (Connectors) واكتب Canva",
-   "اضغط ربط، واطلب تصميمك"
-  ],
-  "links": [
-   {
-    "label": "افتح Claude",
-    "url": "https://claude.ai"
-   }
-  ]
- },
- {
-  "id": "fake-skills",
-  "name": "احمِ نفسك من المهارات المزيفة",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-30",
-  "video": "7713937967215021320",
-  "summary": "نسخ مزيفة من مهارات كلود فيها فايروس. ثلاث طرق تحمي فيها نفسك.",
-  "steps": [
-   "نزّل من حساب المطوّر الأصلي، وابعد عن أي نسخة «محسّنة»",
-   "لا تغرك النجوم، ممكن تكون مشتراة",
-   "افتح الملفات قبل التثبيت: مهارة فيها ملف .exe؟ لا تثبتها"
-  ],
-  "links": []
- },
- {
-  "id": "ui-moments",
-  "name": "UI Moments",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-29",
-  "video": "7713632845050219783",
-  "summary": "٣٢٥ حركة جاهزة لموقعك، تلعب فيها من المتصفح وتنسخ البرومبت لكلود كود.",
-  "steps": [
-   "افتح الموقع واختر الحركة",
-   "اضغط Copy prompt",
-   "الصقه في Claude Code وقل له: حط هالحركة في موقعي"
-  ],
-  "links": [
-   {
-    "label": "افتح UI Moments",
-    "url": "https://guanmo-ai.github.io/ui-moments"
-   }
-  ]
- },
- {
-  "id": "buildwithclaude",
-  "name": "Build with Claude",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-29",
-  "video": "7713617314469530898",
-  "summary": "موقع فيه أكثر من ١٠ آلاف مهارة لكلود، تدور فيه باللي تبيه.",
-  "steps": [
-   "اكتب وش تبي، مثلاً: تصميم",
-   "افتح المهارة وانسخ أمر التثبيت",
-   "شغّله في الترمنال. اقرأ المصدر قبل أي تثبيت"
-  ],
-  "links": [
-   {
-    "label": "افتح الموقع",
-    "url": "https://buildwithclaude.com"
-   }
-  ]
- },
- {
-  "id": "genie-4",
-  "name": "Genie 4 من قوقل",
-  "category": "ai",
-  "free": false,
-  "date": "2026-11-28",
-  "video": "7713265867282320660",
-  "summary": "تكتب وصف وتسوي لك عالم كامل تمشي فيه، وتغيّر فيه وأنت داخله.",
-  "steps": [
-   "متاحة لمشتركين Google AI Ultra",
-   "افتحها من المتصفح واكتب وصف عالمك",
-   "وأنت داخله اكتب: خلّها تمطر، أو حط شخصية"
-  ],
-  "links": [
-   {
-    "label": "صفحة Genie 4",
-    "url": "https://deepmind.google/models/genie/"
-   }
-  ]
- },
- {
-  "id": "chatgpt-dots",
-  "name": "Dots في ChatGPT",
-  "category": "ai",
-  "free": false,
-  "date": "2026-11-28",
-  "video": "7713263885695847701",
-  "summary": "موظف يشتغل عنك ٢٤ ساعة: عنده كمبيوتر ومتصفح ويرتبط بآلاف التطبيقات.",
-  "steps": [
-   "حدّث تطبيق ChatGPT (ينزل لمشتركين Plus بالتدريج)",
-   "سوِّ الدوت حقك من الجوال أو الكمبيوتر",
-   "أعطه هدف، مثلاً: راجع تقويمي كل صباح"
-  ],
-  "links": [
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   }
-  ]
- },
- {
-  "id": "claude-excel",
-  "name": "كلود يسوي ملف إكسل",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-27",
-  "video": "7712805228780735765",
-  "summary": "ملف إكسل كامل بالمعادلات والرسم البياني من جملة وحدة، حتى بالمجاني.",
-  "steps": [
-   "افتح كلود",
-   "قل «ملف إكسل» بالاسم، مثلاً: ملف إكسل لميزانيتي الشهرية",
-   "ما طلع ملف؟ فعّل إنشاء الملفات من الإعدادات"
-  ],
-  "links": [
-   {
-    "label": "افتح Claude",
-    "url": "https://claude.ai"
-   }
-  ]
- },
- {
-  "id": "claude-apps",
-  "name": "كلود يسوي برنامج على جهازك",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-27",
-  "video": "7712802954624896277",
-  "summary": "تطلب برنامج بجملة، ويصير له أيقونة ونافذة مثل أي برنامج على الماك والويندوز.",
-  "steps": [
-   "حمّل تطبيق كلود للماك أو الويندوز",
-   "اطلب البرنامج، مثلاً: مؤقت مذاكرة في شريط القوائم",
-   "اضغط اسمه واختر Install as app"
-  ],
-  "links": [
-   {
-    "label": "حمّل تطبيق Claude",
-    "url": "https://claude.ai/download"
-   }
-  ]
- },
- {
-  "id": "chatgpt-space",
-  "name": "Space في ChatGPT",
-  "category": "ai",
-  "free": false,
-  "date": "2026-11-26",
-  "video": "7712426007180905749",
-  "summary": "صفحات وعروض تفاعلية تحدّث نفسها، وتشتغل عليها مع فريقك.",
-  "steps": [
-   "لمشتركين Plus",
-   "تلقاها في القائمة الجانبية مكان المكتبة",
-   "اربطها بتطبيقاتك عشان تتحدث أول بأول"
-  ],
-  "links": [
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   }
-  ]
- },
- {
-  "id": "how-i-make",
-  "name": "كيف أسوي مقاطعي بالذكاء الاصطناعي",
-  "category": "claude",
-  "free": false,
-  "date": "2026-11-25",
-  "video": "7712008643234876693",
-  "summary": "الطريقة كاملة: كلود كود للسكربت والمشاهد، وElevenLabs للصوت، وHyperFrames للفيديو.",
-  "steps": [
-   "Claude Code يدوّر على الأداة ويكتب السكربت",
-   "الصوت من ElevenLabs، وتصحح أي كلمة غلط",
-   "HyperFrames يحوّل المشاهد لفيديو عمودي"
-  ],
-  "links": [
-   {
-    "label": "Claude Code",
-    "url": "https://claude.com/product/claude-code"
-   },
-   {
-    "label": "ElevenLabs",
-    "url": "https://elevenlabs.io"
-   },
-   {
-    "label": "HyperFrames",
-    "url": "https://github.com/heygen-com/hyperframes"
-   }
-  ]
- },
- {
-  "id": "signudoc",
-  "name": "SignuDoc بديل DocuSign",
-  "category": "ai",
-  "free": true,
-  "date": "2026-11-23",
-  "video": "7711421987079392518",
-  "summary": "توقيع العقود مجاناً ومفتوح المصدر: ترفع PDF، تحط خانات التوقيع، وترسل الرابط.",
-  "steps": [
-   "افتح صفحة المشروع واضغط Deploy",
-   "يتركب على حسابك في Vercel بضغطة",
-   "المجاني يكفي قرابة ٢٥٠ مستند بالشهر"
-  ],
-  "links": [
-   {
-    "label": "صفحة المشروع",
-    "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
-   }
-  ]
- },
- {
-  "id": "live-dictation",
-  "name": "Live Dictation في ChatGPT",
-  "category": "ai",
-  "free": true,
-  "date": "2026-11-21",
-  "video": "7710645413757324545",
-  "summary": "ChatGPT يكتب كلامك وأنت تتكلم، بدون حد العشر دقايق.",
-  "steps": [
-   "افتح ChatGPT",
-   "اضغط أيقونة المايك جنب خانة الكتابة",
-   "ابدأ تتكلم، والنص يطلع أول بأول"
-  ],
-  "links": [
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   }
-  ]
- },
- {
-  "id": "chatgpt-gif",
-  "name": "GIF من ChatGPT",
-  "category": "ai",
-  "free": true,
-  "date": "2026-11-18",
-  "video": "7709531533761088789",
-  "summary": "صور متحركة من جملة وحدة، أو من صورتك أو رسمتك.",
-  "steps": [
-   "افتح ChatGPT",
-   "اكتب: سوّ لي GIF لـ… أو ارفع صورة",
-   "تحكم بالسرعة وعدّل كل لقطة"
-  ],
-  "links": [
-   {
-    "label": "افتح ChatGPT",
-    "url": "https://chatgpt.com"
-   }
-  ]
- },
- {
-  "id": "location-history",
-  "name": "جوالك يعرف وين كنت",
-  "category": "tips",
-  "free": true,
-  "date": "2026-11-18",
-  "video": "7709527708903968020",
-  "summary": "الآيفون والأندرويد يسجلون الأماكن اللي تروحها. هنا تشوفها وتمسحها.",
-  "steps": [
-   "آيفون: الإعدادات ← الخصوصية والأمن ← خدمات الموقع ← خدمات النظام ← المواقع المهمة",
-   "اضغط مسح السجل، أو طفّها",
-   "أندرويد: قوقل ماب ← صورتك ← المخطط الزمني ← الإعدادات"
-  ],
-  "links": []
- },
- {
-  "id": "gemini-hydrogen",
-  "name": "Gemini 4 Hydrogen",
-  "category": "ai",
-  "free": true,
-  "date": "2026-11-18",
-  "video": "7709476103546572053",
-  "summary": "ذكاء قوقل الجديد داخل البحث: يفهم سؤالك حتى لو فيه أخطاء، ويرتب لك الجواب.",
-  "steps": [
-   "اسأل قوقل مثل ما تتكلم",
-   "في تطبيق Gemini يكتب إيميلاتك ويقارن المنتجات",
-   "اربطه بـ Gmail وDrive عشان يجيب من ملفاتك"
-  ],
-  "links": [
-   {
-    "label": "افتح Gemini",
-    "url": "https://gemini.google.com"
-   }
-  ]
- },
- {
-  "id": "automation",
-  "name": "أتمتة شغلك مع Claude",
-  "category": "claude",
-  "free": false,
-  "date": "2026-11-17",
-  "video": "7709197251553578260",
-  "summary": "تربط تطبيقاتك ببعض، والشغل المتكرر يمشي بروحه وأنت نايم.",
-  "steps": [
-   "افتح كلود ← الموصّلات، واختر Zapier أو Make",
-   "سجّل دخولك",
-   "قل له بالكلام وش يسوي، مثلاً: كل طلب جديد احفظه وذكّرني"
-  ],
-  "links": [
-   {
-    "label": "Zapier",
-    "url": "https://zapier.com"
-   },
-   {
-    "label": "Make",
-    "url": "https://www.make.com"
-   }
-  ]
- },
- {
-  "id": "connect-social",
-  "name": "اربط تيك توك بـ Claude",
-  "category": "claude",
-  "free": false,
-  "date": "2026-11-17",
-  "video": "7709147058095082772",
-  "summary": "كلود يقرأ أرقام حسابك ويحللها ويجدول منشوراتك.",
-  "steps": [
-   "افتح كلود ← الإعدادات ← الموصّلات ← تصفّح",
-   "اكتب Metricool أو Windsor واضغط ربط",
-   "اسأله: وش أفضل مقطع نزلته هالشهر؟"
-  ],
-  "links": [
-   {
-    "label": "Metricool",
-    "url": "https://metricool.com"
-   },
-   {
-    "label": "Windsor.ai",
-    "url": "https://windsor.ai"
-   }
-  ]
- },
- {
-  "id": "content-skills",
-  "name": "٧ مهارات تيك توك لكلود",
-  "category": "claude",
-  "free": true,
-  "date": "2026-11-17",
-  "video": "7709106589793324308",
-  "summary": "مهارات مجانية تخلي Claude يكتب لك هوكات وسكربتات تيك توك.",
-  "steps": [
-   "افتح صفحة المهارات",
-   "حمّلها وركّبها في Claude Code",
-   "اطلب: اكتب لي هوك لمقطعي الجاي"
-  ],
-  "links": [
-   {
-    "label": "صفحة المهارات",
-    "url": "https://github.com/vyralcontent/content-skills"
-   }
-  ]
- }
+  {
+    "id": "icloud-contacts",
+    "name": "استرجاع الأرقام المحذوفة من iCloud",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-25",
+    "video": "7723275135045635336",
+    "summary": "حذفت رقم بالغلط؟ iCloud يحفظ نسخ قديمة من جهات الاتصال تقدر ترجع لها، إذا كانت مزامنتها مفعّلة.",
+    "steps": [
+      "من الكمبيوتر ادخل iCloud.com وسجّل بحسابك",
+      "اضغط Data Recovery ثم Restore Contacts",
+      "اختر Restore بجانب تاريخ قبل الحذف",
+      "انتبه: أرقامك الحالية تتبدّل بالنسخة القديمة، وiCloud يحفظ الحالية قبلها"
+    ],
+    "links": [
+      {
+        "label": "شرح Apple بالعربي",
+        "url": "https://support.apple.com/ar-kw/102508"
+      }
+    ]
+  },
+  {
+    "id": "claude-3-connectors",
+    "name": "٣ إضافات لـ Claude: Spotify وBooking وGoogle Calendar",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-25",
+    "video": "7723200875421797650",
+    "summary": "تربط تطبيقاتك بـ Claude بدون أي كود: يقترح لك أغاني، ويدوّر لك فندق، ويحط مواعيدك. بلاي ليست من وصف المزاج لمشتركي Spotify Premium، والحجز تكمّله في موقع Booking.",
+    "steps": [
+      "اضغط علامة + جنب خانة الكتابة في Claude",
+      "اختر Connectors",
+      "دوّر اسم التطبيق واضغط ربط",
+      "اطلب منه اللي تبي بكلامك العادي"
+    ],
+    "links": [
+      {
+        "label": "إعلان Claude",
+        "url": "https://claude.com/resources/articles/connectors-for-everyday-life"
+      },
+      {
+        "label": "Spotify داخل Claude",
+        "url": "https://newsroom.spotify.com/2026-04-23/claude-integration/"
+      },
+      {
+        "label": "Booking.com داخل Claude",
+        "url": "https://developers.booking.com/mcp/booking-connector/about"
+      },
+      {
+        "label": "Google Calendar",
+        "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+      }
+    ]
+  },
+  {
+    "id": "adobe-free",
+    "name": "ArtCraft: بدائل Adobe المجانية",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-25",
+    "video": "7723089996323851538",
+    "summary": "١٨ برنامج مجاني ومفتوح المصدر، منها PhotoCraft بدل Photoshop وPdfCraft بدل Acrobat. للحين نسخ تجريبية، زينة للتجربة والشغل الخفيف.",
+    "steps": [
+      "ادخل getartcraft.com واختر البرنامج اللي يناسبك",
+      "حمّل نسخة Windows أو Mac",
+      "خل عندك نسخة من ملفك قبل تعدّل عليه"
+    ],
+    "links": [
+      {
+        "label": "الموقع الرسمي",
+        "url": "https://getartcraft.com/apps"
+      },
+      {
+        "label": "PhotoCraft على GitHub",
+        "url": "https://github.com/storytold/photocraft"
+      },
+      {
+        "label": "PdfCraft على GitHub",
+        "url": "https://github.com/storytold/pdfcraft"
+      }
+    ]
+  },
+  {
+    "id": "claude-quick-write",
+    "name": "quick write في Claude: تكلّم ويكتب",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-24",
+    "video": "7722903355546144007",
+    "summary": "ميزة تجريبية في تطبيق Claude للكمبيوتر: تضغط زر وتتكلم، وينكتب كلامك في أي برنامج تقريباً. اللغات غير الإنجليزية لسا تجريبية.",
+    "steps": [
+      "حدّث تطبيق Claude على الكمبيوتر",
+      "من الإعدادات ← Desktop app ← Quick write فعّل Dictate anywhere",
+      "حط المؤشر وين تبي، واضغط مطوّل على Right Command (ماك) أو Right Ctrl (ويندوز) وتكلم",
+      "راجع النص قبل ترسله"
+    ],
+    "links": [
+      {
+        "label": "إعلان Claude",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      },
+      {
+        "label": "طريقة التشغيل",
+        "url": "https://support.claude.com/en/articles/18981055"
+      }
+    ]
+  },
+  {
+    "id": "whatsapp-password",
+    "name": "كلمة سر WhatsApp",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-24",
+    "video": "7722766820549201159",
+    "summary": "التحقق بخطوتين في WhatsApp يترقّى من رمز ستة أرقام إلى كلمة سر، تدريجياً.",
+    "steps": [
+      "في الآيفون: أنت ← الحساب ← التحقق بخطوتين",
+      "أنشئ كلمة سر من ثمان خانات على الأقل، فيها حرف ورقم",
+      "أضف إيميلك عشان تقدر ترجع لحسابك",
+      "لا تعطي رمز التسجيل لأي أحد"
+    ],
+    "links": [
+      {
+        "label": "شرح واتساب الرسمي",
+        "url": "https://faq.whatsapp.com/1920866721452534/?locale=ar_AR"
+      }
+    ]
+  },
+  {
+    "id": "muse-network",
+    "name": "Muse Network: مساعدك يكلّم مساعد صاحبك",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-22",
+    "video": "7722095755179216136",
+    "summary": "ميزة من Meta تخلي مساعد Muse حقك يكلّم مساعد صاحبك: يقارنون الجداول وينسّقون المواعيد، وأنت تشوف المحادثة وتختار وش ينشارك. تطبيق Muse مجاني، وسعر الميزة نفسها ما انذكر. المعلومات من Meta، ما جربناها بأنفسنا.",
+    "steps": [
+      "افتح Muse وروح لتبويب Network من القائمة الجانبية.",
+      "أرسل دعوة للي تبي تضيفه، ولازم يكون عنده Muse ويقبلها.",
+      "اختر مين يتشارك معه ووش يقدر يشوف.",
+      "اطلب من Muse ينسّق الموعد وتابع المحادثة."
+    ],
+    "links": [
+      {
+        "label": "Muse",
+        "url": "https://muse.ai/"
+      },
+      {
+        "label": "إعلان Meta",
+        "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      }
+    ]
+  },
+  {
+    "id": "claude-3d-builds",
+    "name": "Claude 3D Builds: مجسّم من جملة",
+    "category": "claude",
+    "free": false,
+    "date": "2026-12-22",
+    "video": "7722095189816347922",
+    "summary": "تكتب وش تبي وClaude يبني لك مجسّم ثلاثي الأبعاد تحرّكه وتجرّبه، وتنزّل ملفات للطباعة أو قوالب للقص. تجريبي ولمشتركين Pro وMax وUltra. المعلومات من Anthropic، ما جربناه بأنفسنا.",
+    "steps": [
+      "فعّل خيار Create and edit files من Settings ثم Capabilities.",
+      "اكتب وصف الشي اللي تبيه، أو أرفق صورة أو رسمة.",
+      "انتظر أول تصميم (ياخذ عدة دقايق) وجرّبه وعدّل عليه.",
+      "نزّل الملف بصيغة 3MF أو STL أو STEP."
+    ],
+    "links": [
+      {
+        "label": "إعلان Anthropic",
+        "url": "https://claude.com/resources/articles/claude-3d-builds"
+      },
+      {
+        "label": "صفحة المساعدة",
+        "url": "https://support.claude.com/en/articles/19151300"
+      }
+    ]
+  },
+  {
+    "id": "gemini-live-agent",
+    "name": "Gemini Live صار يشتغل عنك",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-21",
+    "video": "7721722327808970002",
+    "summary": "أكبر تحديث لـ Gemini Live: تعطيه كذا طلب وأنت تكلّمه، يرتّب اللي يشوفه بالكاميرا في جدول Google Sheets، ويكمّل الشغل حتى لو سكّرت وقفلت جوالك ويرسل لك تنبيه. ببلاش على الآيفون والأندرويد، ويستأذنك قبل الإيميل أو تعديل المواعيد. تبويب Agent للحين مو في الخليج. المعلومات من Google، ما جربناه بأنفسنا.",
+    "steps": [
+      "افتح تطبيق Gemini في جوالك.",
+      "اضغط زر Live وابدأ تكلّمه.",
+      "عطه مهامك، أو وجّه الكاميرا على أغراضك ويرتّبها لك في جدول.",
+      "تقدر تقفل جوالك، وهو يرسل لك تنبيه إذا خلص."
+    ],
+    "links": [
+      {
+        "label": "Gemini",
+        "url": "https://gemini.google.com/"
+      },
+      {
+        "label": "إعلان Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-live-camera",
+    "name": "ChatGPT يشوف بالكاميرا ويكلمك مباشرة",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-20",
+    "video": "7721345655616163079",
+    "summary": "تحديث GPT Live يخلي ChatGPT يسمع ويشوف ويتكلم مع بعض: يمشي معك خطوة خطوة، ويترجم المنيو، ويشوف شاشة جوالك. الكاميرا ومشاركة الشاشة لمشتركين Plus وفوق، وFree وGo صوت بس. المعلومات من OpenAI، ما جربناه بأنفسنا.",
+    "steps": [
+      "افتح تطبيق ChatGPT في جوالك وابدأ محادثة صوتية.",
+      "اضغط علامة الفيديو فوق على اليمين ووجّه الكاميرا على اللي تبي تسأل عنه.",
+      "تقدر تشاركه شاشة جوالك وتسأله عن أي إعداد.",
+      "ممكن يغلط في الكتابة الصغيرة والحركة السريعة، فلا تعتمد عليه في شي خطير."
+    ],
+    "links": [
+      {
+        "label": "ChatGPT",
+        "url": "https://chatgpt.com/"
+      },
+      {
+        "label": "إعلان OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "label": "ملاحظات التحديث",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      }
+    ]
+  },
+  {
+    "id": "google-vids",
+    "name": "Google Vids: لين 25 فيديو مجاناً بالذكاء الاصطناعي",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-19",
+    "video": "7721024098331168008",
+    "summary": "تكتب جملة بالعربي ويطلع لك فيديو مع صوته. العرض لين 31 يناير 2027، والحسبة بالثواني: حسابنا المجاني طلع له 250 ثانية، يعني 25 فيديو كل واحد 10 ثواني.",
+    "steps": [
+      "افتح vids.new من الكمبيوتر وادخل بحساب Google العادي.",
+      "اختار «إنشاء فيديوهات بالذكاء الاصطناعي» واكتب وصف الفيديو بالعربي.",
+      "حدد عمودي أو أفقي ومدة الفيديو. كل ما طوّلته قل العدد.",
+      "إذا عجبك اضغط «إدراج» عشان ما يضيع، وبعدها نزّله MP4 من قائمة ملف."
+    ],
+    "links": [
+      {
+        "label": "Google Vids",
+        "url": "https://vids.new"
+      },
+      {
+        "label": "إعلان Google عن العرض",
+        "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+      }
+    ]
+  },
+  {
+    "id": "snap-brila",
+    "name": "Snap يسوي لك موقع من فيديو جوال",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-19",
+    "video": "7720993120502041857",
+    "summary": "تصوّر محلك بالجوال وتتكلم عنه، ويطلّع لك موقع كامل بالعربي مجاناً وبدون حساب. جربناه بفيديو ثلاثين ثانية، وطلع الموقع بأقل من دقيقتين والأسعار صح.",
+    "steps": [
+      "ادخل على snap.brila.ai من جوالك.",
+      "صوّر المحل وقل اسمه والأسعار وأوقات الدوام. الموقع ينزل عام، فلا تصوّر شي خاص.",
+      "بعد ما يطلع الموقع، اكتب له أي تعديل تبيه، مثل: خل اللاتيه بخمسة عشر ريال.",
+      "تبي تحذفه؟ احذفه من نفس المتصفح اللي سويته فيه."
+    ],
+    "links": [
+      {
+        "label": "موقع Snap",
+        "url": "https://snap.brila.ai/"
+      },
+      {
+        "label": "الخصوصية والحذف",
+        "url": "https://snap.brila.ai/privacy"
+      }
+    ]
+  },
+  {
+    "id": "muse-photo-film",
+    "name": "Muse يسوي لك فيلم كامل من صورة وحدة",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-18",
+    "video": "7720658362781715730",
+    "summary": "ترفع صورتك في Muse وتكتب له وين تبي تروح، ويطلّع لك فيلم أنت بطله، بالصوت والتعليق. جربناه وطلع فيلم أربعة وأربعين ثانية من صورة وحدة وطلب واحد.",
+    "steps": [
+      "ادخل على muse.ai وسجّل دخولك.",
+      "ارفع صورة وحدة لك.",
+      "اكتب له القصة: وين تبدأ وين تنتقل، مثل: غابة، بعدين عالم الديناصورات، بعدين عالم الذكاء الاصطناعي."
+    ],
+    "links": [
+      {
+        "label": "موقع Muse",
+        "url": "https://muse.ai"
+      }
+    ]
+  },
+  {
+    "id": "muse-video-2",
+    "name": "Muse Video 2 يسوي فيديو يتكلم خليجي",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-18",
+    "video": "7720515573188168967",
+    "summary": "موديل الفيديو الجديد في Muse من Meta: تكتب له وش تبي يقول الشخص، ويطلّع لك مقطع لين ثلاثين ثانية مع الصوت. جربناه بالخليجي وطلع الكلام بالضبط.",
+    "steps": [
+      "ادخل على muse.ai وسجّل دخولك.",
+      "اكتب له: سوّ لي فيديو بموديل Muse Video 2، ووصف الشخص والمكان.",
+      "حط الجملة اللي تبيه يقولها بين علامتي تنصيص، وقل له اللهجة."
+    ],
+    "links": [
+      {
+        "label": "موقع Muse",
+        "url": "https://muse.ai"
+      }
+    ]
+  },
+  {
+    "id": "ios-273",
+    "name": "Siri AI في iOS 27.3",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-17",
+    "video": "7720338791612910866",
+    "summary": "تحديث iOS 27.3 خلّى Siri يرتّب الصور في ألبومات، وينقل الإيميلات لمجلدات، ويقرا صفحة Safari كاملة ويطلّع منها اللي تبي. للحين ما يدعم العربي.",
+    "steps": [
+      "حدّث الجوال من الإعدادات ← عام ← تحديث البرنامج.",
+      "خلّ لغة Siri ولغة الجوال English، وتأكد إن جوالك يدعم Apple Intelligence.",
+      "جرّب مثلاً: Organize my photos from today into a new album."
+    ],
+    "links": [
+      {
+        "label": "إعلان أبل الرسمي",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+      }
+    ]
+  },
+  {
+    "id": "truecaller-unlist",
+    "name": "احذف رقمك من Truecaller",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-16",
+    "video": "7719582385980837138",
+    "summary": "تقدر تشيل رقمك من بحث Truecaller عشان ما يطلع اسمك للي يبحث عنه. انتبه: الحذف ما ينتعاد، وتخسر إظهار المتصل وحماية الإزعاج.",
+    "steps": [
+      "لو عندك حساب في Truecaller، عطّله أول من Privacy Center داخل التطبيق.",
+      "افتح صفحة إلغاء الإدراج الرسمية واكتب رقمك مع رمز الدولة.",
+      "أكّد الطلب، والحذف ياخذ لين 24 ساعة."
+    ],
+    "links": [
+      {
+        "label": "صفحة إلغاء الإدراج من Truecaller",
+        "url": "https://www.truecaller.com/unlisting"
+      }
+    ]
+  },
+  {
+    "id": "adobe-claude",
+    "name": "أدوبي داخل كلود | Adobe for Claude",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-16",
+    "summary": "ارفع صورتك وقل لكلود وش تبي تغيّر فيها باستخدام أدوبي، وبعدها اضبط الإضاءة والتباين والألوان بيدك جنب المحادثة. الإضافة متاحة حتى مع حساب كلود المجاني، وتسجيل الدخول بأدوبي يفتح مزايا إضافية.",
+    "steps": [
+      "افتح Claude من المتصفح أو تطبيق الكمبيوتر واختر Customize من القائمة الجانبية.",
+      "افتح Plugins وابحث عن Adobe وثبّت الإضافة.",
+      "من صفحة الإضافة افتح Connectors واضغط Connect وراجع الصلاحيات.",
+      "ارفع صورة غروب في المحادثة وجرّب الطلب اللي تحت.",
+      "افتح المحرّر جنب المحادثة، وإذا حسّيت الألوان قوية خفّف التشبّع من Saturation."
+    ],
+    "code": [
+      "استخدم Adobe لتعديل هالصورة. ارفع الإضاءة شوي وخلّ ألوان الغروب أدفى، وحافظ على تفاصيل السماء ولون المباني الطبيعي."
+    ],
+    "links": [
+      {
+        "label": "افتح Claude",
+        "url": "https://claude.ai/"
+      },
+      {
+        "label": "دليل التركيب من Adobe",
+        "url": "https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-claude.html"
+      },
+      {
+        "label": "تحديث المحرّر",
+        "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
+      }
+    ]
+  },
+  {
+    "id": "skydive",
+    "name": "Skydive من OpenAI",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-16",
+    "video": "7719760418855521554",
+    "summary": "ChatGPT يتحكم في الماك حقك وأنت تكلّمه: يضغط ويكتب ويتنقل بين البرامج، ويأشّر لك على الشاشة وين تضغط. للحين لمشتركين Pro وBusiness Premium، في تطبيق ChatGPT للماك بس، ومتاح في السعودية والخليج.",
+    "steps": [
+      "حدّث تطبيق ChatGPT للماك لآخر نسخة.",
+      "اضغط أيقونة Skydive تحت، جنب صورة حسابك.",
+      "قل له وش تبي بصوتك أو بالكتابة، وقاطعه متى ما تبي.",
+      "انتبه: ينحسب من حد استخدامك، مثلاً Pro 100 يعطيك 5 ساعات في الأسبوع."
+    ],
+    "links": [
+      {
+        "label": "صفحة Skydive من OpenAI",
+        "url": "https://openai.com/index/meet-skydive/"
+      }
+    ]
+  },
+  {
+    "id": "claude-widgets",
+    "name": "ويدجت Claude للجوال",
+    "category": "claude",
+    "free": false,
+    "date": "2026-12-15",
+    "video": "7719504864635669778",
+    "summary": "Claude يسوي لك ويدجت للشاشة الرئيسية بجملة وحدة. جرّبنا ويدجت مواقيت الصلاة مع عدّاد للصلاة الجاية، وعدّاد تنازلي لرمضان. الميزة تجريبية في Pro وMax وUltra، وتحتاج iOS 26.4 أو أحدث، أو Android 12 أو أحدث.",
+    "steps": [
+      "حدّث تطبيق Claude، وافتح تبويب الكود واطلب الويدجت بجملة وحدة.",
+      "اضغط مطوّل على الشاشة الرئيسية، واختر تعديل، بعدها إضافة أداة، واختر Claude.",
+      "الويدجت يتحدّث كل 15 إلى 60 دقيقة، ويحسب من حد استخدامك.",
+      "قارن المواقيت بتطبيق تثق فيه، لأنها ممكن تختلف دقيقة أو دقيقتين."
+    ],
+    "links": [
+      {
+        "label": "شرح الويدجت من Claude",
+        "url": "https://claude.com/resources/articles/make-widgets"
+      }
+    ]
+  },
+  {
+    "id": "muse-whatsapp",
+    "name": "Muse داخل WhatsApp",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-15",
+    "video": "7719490898974838023",
+    "summary": "جرّبنا Muse من Meta داخل الواتساب: ذكّرنا بموعد، وجاب أسعار مبدئية مع روابط المتاجر، وحمّل مقطع تيك توك بدون علامة مائية مرة ورفض مقطع ثاني. مجاني بحد استخدام أسبوعي.",
+    "steps": [
+      "نزّل تطبيق Muse، وادخل على الإعدادات، واربطه بالواتساب.",
+      "اكتب له طلبك في محادثته: تذكير، سعر، أو رابط مقطع.",
+      "لا تعتمد على أول سعر يعطيك، وتأكد من المتجر بنفسك.",
+      "حمّل مقاطعك أنت، أو مقاطع عطوك أصحابها إذن."
+    ],
+    "links": [
+      {
+        "label": "صفحة Muse من Meta",
+        "url": "https://ai.meta.com/muse/"
+      }
+    ]
+  },
+  {
+    "id": "four-agents",
+    "name": "Dots ولا Muse ولا Grok Bot ولا MausBot؟",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-14",
+    "video": "7719181196193795336",
+    "summary": "أربع مساعدين يشتغلون عنك، وكل واحد له شغله. Muse فيه استخدام مجاني ويفهم عربي، وDots داخل ChatGPT Plus، وGrok Bot فريق مساعدين باشتراك مدفوع، وMausBot برنامجه مجاني ومفتوح المصدر بس يحتاج اشتراكك في Claude أو ChatGPT. جرّبنا Muse بنفسنا، وMausBot وGrok Bot من مواقعهم الرسمية.",
+    "steps": [
+      "ما تبي تدفع؟ ابدأ بـ Muse، وتأكد من نتايجه بنفسك.",
+      "عندك ChatGPT Plus؟ افتح chatgpt.com/dots من المتصفح في الكمبيوتر.",
+      "تبي فريق مساعدين يسلّمون الشغل لبعض؟ شوف Grok Bot.",
+      "تفهم في التقنية؟ نزّل MausBot على جهازك، ولا تعطيه صلاحية ملفاتك إلا إذا تحتاج."
+    ],
+    "links": [
+      {
+        "label": "افتح Muse",
+        "url": "https://muse.ai/"
+      },
+      {
+        "label": "افتح Dots",
+        "url": "https://chatgpt.com/dots"
+      },
+      {
+        "label": "عن Grok Bot",
+        "url": "https://docs.grok.com/grok-bot/overview"
+      },
+      {
+        "label": "موقع MausBot",
+        "url": "https://mausbot.com/"
+      }
+    ]
+  },
+  {
+    "id": "synthid",
+    "name": "SynthID Detector",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-14",
+    "video": "7719130484294438151",
+    "summary": "موقع من Google يكشف العلامة المخفية في الصور والفيديو والصوت المسوّى بأدوات Google وشركائها مثل OpenAI وApple. جرّبناه: كشف صورة من Gemini، وما كشف صوت ذكاء اصطناعي من شركة ثانية، فإذا ما لقى علامة ما يعني إن الملف حقيقي.",
+    "steps": [
+      "ادخل على synthid.com وسجّل بحساب Google.",
+      "ارفع الصورة أو الفيديو أو الصوت.",
+      "إذا قال detected فالملف مسوّى أو معدّل بأداة تدعمه.",
+      "إذا قال not detected لا تعتبره دليل إن الملف حقيقي."
+    ],
+    "links": [
+      {
+        "label": "افتح SynthID Detector",
+        "url": "https://synthid.com/"
+      }
+    ]
+  },
+  {
+    "id": "muse",
+    "name": "Muse من Meta",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-13",
+    "video": "7718758147174845703",
+    "summary": "مساعد من Meta وصل الخليج ويفهم عربي، وعنده متصفح خاص يفتح المواقع ويدوّر بدالك. جرّبته على أرخص سعر AirPods Pro 3 في السعودية: الأسعار الثلاثة طلعت صح، بس غلط وقال ما لقاها في جرير وهي موجودة. فيه استخدام مجاني بحدود، ولعمر 18 وفوق.",
+    "steps": [
+      "ادخل على muse.ai أو نزّل التطبيق، وسجّل دخولك.",
+      "افتح الإعدادات ثم Data controls، وقفّل خيار التدريب على محادثاتك، لأنه مفتوح من البداية.",
+      "اكتب طلبك بالعربي، وقل له لا يشتري شي.",
+      "تأكد من النتيجة بنفسك، ولا تربط بطاقتك ولا إيميلك إلا إذا تحتاجهم."
+    ],
+    "links": [
+      {
+        "label": "افتح Muse",
+        "url": "https://muse.ai/"
+      },
+      {
+        "label": "تطبيق الآيفون",
+        "url": "https://apps.apple.com/sa/app/id6760173601"
+      }
+    ]
+  },
+  {
+    "id": "claude-for-excel",
+    "name": "Claude داخل Excel",
+    "category": "claude",
+    "free": false,
+    "date": "2026-12-12",
+    "video": "7718481132400020754",
+    "summary": "إضافة رسمية تفتح Claude على جنب ملفك في Excel: يشرح المعادلات، ويلقى سبب الخطأ، ويغيّر الأرقام والمعادلات مكانها. تحتاج اشتراك Pro وفوق، وما تدعم الآيباد ولا Excel 2019 ولا الماكرو.",
+    "steps": [
+      "من متجر Microsoft ثبّت «Claude for Microsoft 365» (زر Get it now).",
+      "افتح Excel: في ويندوز Home ثم Add-ins، وفي ماك Tools ثم Add-ins.",
+      "شغّل Claude وسجّل دخولك.",
+      "اشتغل على نسخة من ملفك، وراجع الأرقام بنفسك."
+    ],
+    "links": [
+      {
+        "label": "ثبّت الإضافة",
+        "url": "https://marketplace.microsoft.com/en-us/product/office/WA200010725"
+      },
+      {
+        "label": "الشرح الرسمي",
+        "url": "https://claude.com/docs/office-agents/excel"
+      }
+    ]
+  },
+  {
+    "id": "agents-compare",
+    "name": "Dots ولا Duet ولا Hermes؟ أي مساعد يناسبك",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-12",
+    "video": "7718461780879592722",
+    "summary": "مقارنة بين أربع مساعدين يشتغلون عنك. Dots الأسرع، وClaude Duet للإيميلات والمواعيد، وHermes مجاني ويبي خبرة تقنية، وAutopilot للشركات بس. أرقام السرعة والأخبار من اختبار AIMultiple (نوفمبر 2026) على باقات أغلى من Plus وPro، وAutopilot ما دخل الاختبار.",
+    "steps": [
+      "تدفع على ChatGPT Plus؟ جرّب Dots.",
+      "تدفع على Claude Pro؟ جرّب Claude Duet.",
+      "ما تدفع وتفهم في التقنية؟ ابدأ بـ Hermes، وانتبه: يقدر يشغّل أوامر على جهازك."
+    ],
+    "links": [
+      {
+        "label": "طريقة تشغيل Dots",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      },
+      {
+        "label": "صفحة Claude Duet",
+        "url": "https://claude.com/product/claude-duet"
+      },
+      {
+        "label": "موقع Hermes Agent",
+        "url": "https://hermes-agent.nousresearch.com/"
+      },
+      {
+        "label": "اختبار AIMultiple",
+        "url": "https://aimultiple.com/always-on-agents"
+      }
+    ]
+  },
+  {
+    "id": "gemini-vs-chatgpt",
+    "name": "Gemini المجاني ضد ChatGPT المدفوع",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-12",
+    "video": "7718423646301211911",
+    "summary": "عطيت Gemini بحساب مجاني وGPT-6.3 Astra المدفوع نفس المقطع ونفس الأسئلة. الاثنين جابوا عدد القطط واللوحة وكلمات الأغنية صح. المجاني أسرع، والمدفوع انتبه للتصفيق والحركة المعكوسة. تجربة وحدة على مقطع واحد.",
+    "steps": [
+      "ادخل Gemini وسجّل دخولك بحساب Google (المجاني يكفي).",
+      "اضغط + واختر «الملفات» وارفع مقطعك.",
+      "اسأله عن اللي يصير في المقطع أو اللي ينسمع فيه."
+    ],
+    "links": [
+      {
+        "label": "افتح Gemini",
+        "url": "https://gemini.google.com"
+      },
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "gpt-astra",
+    "name": "GPT-6.3 Astra: ChatGPT يشوف الفيديو ويسمعه",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-12",
+    "video": "7718408753908927762",
+    "summary": "نموذج Astra الجديد في ChatGPT يفهم الصوت والصورة مع بعض: جرّبته على مقطع قطط ترقص، فكتب كلمات الأغنية صح، وقرا اللوحة، وحدّد الحركة بالثانية، وعدّ القطط صح. متاح لمشتركي Plus وفوق.",
+    "steps": [
+      "ادخل ChatGPT بحساب Plus أو أعلى.",
+      "اختر GPT-6.3 Astra من قائمة النماذج.",
+      "ارفع المقطع واسأله اللي تبي عنه."
+    ],
+    "links": [
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      },
+      {
+        "label": "إعلان OpenAI عن Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    ]
+  },
+  {
+    "id": "canva-cora",
+    "name": "Canva Cora: يصمّم مشروعك كامل من جملة",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-11",
+    "video": "7717995903298129204",
+    "summary": "Cora الجديد في Canva يسوّي لمشروعك هوية كاملة من جملة وحدة: بوستر افتتاح، منشورات انستقرام، ومنيو بالأسعار، وكلها تنعدّل بيدك. موجود حتى في الحساب المجاني.",
+    "steps": [
+      "ادخل Canva وسجّل دخول (الحساب المجاني يكفي).",
+      "اضغط على Cora.",
+      "اكتب فكرة مشروعك بجملة وحدة، وعدّل التصاميم اللي يطلّعها بيدك."
+    ],
+    "links": [
+      {
+        "label": "افتح Canva",
+        "url": "https://www.canva.com"
+      },
+      {
+        "label": "إعلان Canva عن Cora",
+        "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      }
+    ]
+  },
+  {
+    "id": "claude-duet",
+    "name": "Claude Duet: يشتغل عنك قبل ما تطلب",
+    "category": "claude",
+    "free": false,
+    "date": "2026-12-11",
+    "video": "7717987024443133191",
+    "summary": "مساعد من Claude يشيّك على إيميلك وتقويمك ويبدأ المهام بنفسه، مثل تنبيهك إن اشتراك بيتجدّد قبل ما ينسحب المبلغ. ما يرسل شي باسمك إلا بموافقتك.",
+    "steps": [
+      "افتح claude.ai/duet أو نزّل تطبيق Claude Duet (يحتاج اشتراك Pro أو أعلى).",
+      "وافق على الإعداد، واربط Gmail والتقويم إذا مو مربوطة.",
+      "اكتب له الأمر اللي تحت، وخلّه يكمّل بنفسه."
+    ],
+    "code": [
+      "شيّك على إيميلي في آخر أسبوع، وقل لي وش الأشياء المهمة اللي تحتاج مني رد أو إجراء، ورتّبها حسب الأهمية. لا ترسل شي."
+    ],
+    "links": [
+      {
+        "label": "افتح Claude Duet",
+        "url": "https://claude.ai/duet"
+      },
+      {
+        "label": "صفحة Claude Duet",
+        "url": "https://claude.com/product/claude-duet"
+      }
+    ]
+  },
+  {
+    "id": "claude-xray",
+    "name": "صوّر أي شي وClaude يفكّكه",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-10",
+    "video": "7717729026915257608",
+    "summary": "ترفع صورة جوال أو سيارة أو أي شي، وClaude يرسم لك رسم تفاعلي يوريك وش داخله: كل قطعة وش تسوي ومن وش مصنوعة.",
+    "steps": [
+      "افتح claude.ai أو تطبيق Claude (يشتغل حتى بالحساب المجاني).",
+      "ارفع صورة الشي اللي تبي تعرف وش داخله.",
+      "اكتب الأمر اللي تحت، وحرّك الرسم واضغط على القطع."
+    ],
+    "code": [
+      "فكّكه وارسمه رسم تفاعلي: وش داخله، وكل قطعة وش تسوي ومن وش مصنوعة"
+    ],
+    "links": [
+      {
+        "label": "افتح Claude",
+        "url": "https://claude.ai"
+      },
+      {
+        "label": "شرح الميزة من Anthropic",
+        "url": "https://claude.com/resources/articles/claude-builds-visuals"
+      }
+    ]
+  },
+  {
+    "id": "meta-ads-spy",
+    "name": "إعلانات منافسينك من مكتبة ميتا",
+    "category": "claude",
+    "free": false,
+    "date": "2026-12-10",
+    "video": "7717710768963128583",
+    "summary": "مكتبة إعلانات ميتا تعرض كل إعلانات منافسينك مجاناً، والإعلان اللي صار له شهور شغّال غالباً جايب فلوس. Claude يقراها ويكتب لك إعلانات بأسلوبها.",
+    "steps": [
+      "افتح Claude in Chrome (يحتاج اشتراك Claude المدفوع)",
+      "انسخ الأمر تحت، وغيّر المجال ورابط متجرك",
+      "Claude يفتح المكتبة ويقرا الإعلانات ويرتبها من الأقدم",
+      "يطلّع لك وش يتكرر ويكتب ٣ إعلانات بكلامك، مو نسخ"
+    ],
+    "code": [
+      "افتح https://www.facebook.com/ads/library واختر الدولة الكويت وابحث عن \"عطور\". اقرا أول ٣٠ إعلان نشط، ورتبها حسب أقدم تاريخ تشغيل (الإعلان اللي صار له شهور شغّال غالباً جايب نتيجة). طلّع لي: العروض المتكررة، الأسعار، طريقة الكلام، وزر الطلب الأكثر استخدام. بعدها اكتب لي ٣ إعلانات لمتجري <رابط متجرك> بنفس الأنماط، بكلامي أنا، بدون ما تنسخ نصهم."
+    ],
+    "links": [
+      {
+        "label": "مكتبة إعلانات ميتا",
+        "url": "https://www.facebook.com/ads/library"
+      },
+      {
+        "label": "Claude in Chrome",
+        "url": "https://claude.com/chrome"
+      }
+    ]
+  },
+  {
+    "id": "claude-explore",
+    "name": "Explore في Claude",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-10",
+    "video": "7717651945065876743",
+    "summary": "صفحة جديدة في كلود فيها أشياء سوّاها ناس بـ Claude: تتفرّج عليها بدون حساب، وتسوي نسختك من أي وحدة وتعدّل عليها.",
+    "steps": [
+      "افتح claude.ai/explore من الويب أو الكمبيوتر",
+      "اختر أي وحدة واضغط Open عشان تجربها",
+      "سجّل دخول واضغط Make your own عشان تصير لك نسختك",
+      "سوّاها ناس وAnthropic ما تتأكد منها، فلا تكتب فيها معلوماتك الخاصة"
+    ],
+    "links": [
+      {
+        "label": "صفحة Explore",
+        "url": "https://claude.ai/explore"
+      },
+      {
+        "label": "شرح Anthropic الرسمي",
+        "url": "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts"
+      }
+    ]
+  },
+  {
+    "id": "clean-your-phone",
+    "name": "مهارة Clean Your Phone",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-09",
+    "video": "7717352032495045896",
+    "summary": "مهارة مجانية لـ Claude Code: على الأندرويد تفحص التطبيقات وما تشيل شي إلا بموافقتك، وعلى الآيفون تمشي معك على إعدادات الخصوصية.",
+    "steps": [
+      "الإعدادات ← عام ← VPN وإدارة الأجهزة: أي ملف ما تعرفه لا تطنّشه",
+      "الخصوصية ← التتبّع: طفّ «السماح للتطبيقات بطلب التتبّع»",
+      "الخصوصية ← خدمات الموقع ← خدمات النظام ← المواقع المهمة",
+      "على الأندرويد: ركّب المهارة في Claude Code وخلّها تفحص جوالك"
+    ],
+    "links": [
+      {
+        "label": "المهارة على GitHub",
+        "url": "https://github.com/Mingo07-dev/Clean_your_phone"
+      }
+    ]
+  },
+  {
+    "id": "hermes-agent",
+    "name": "Hermes Agent",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-09",
+    "video": "7717329704323271943",
+    "summary": "مساعد ذكاء اصطناعي مجاني ومفتوح المصدر يشتغل على جهازك: يدوّر لك ويلخّص، ويتذكّرك ويتعلّم منك، وتكلّمه من Telegram أو WhatsApp.",
+    "steps": [
+      "نزّل التطبيق من الموقع الرسمي بس",
+      "سوّ حساب مجاني في Nous Portal عشان النموذج المجاني",
+      "لا تعطيه صلاحيات على جهازك وأنت مو فاهم وش يسوي"
+    ],
+    "links": [
+      {
+        "label": "الموقع الرسمي",
+        "url": "https://hermes-agent.nousresearch.com"
+      },
+      {
+        "label": "Nous Portal",
+        "url": "https://portal.nousresearch.com"
+      }
+    ]
+  },
+  {
+    "id": "nano-banana",
+    "name": "Nano Banana 3",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-09",
+    "video": "7717273591456304391",
+    "summary": "تعدّل شي واحد في صورتك والباقي ما يتحرك، وتقسم الصورة طبقات، وتطلّع ملصقات بخلفية شفافة.",
+    "steps": [
+      "افتح تطبيق Gemini أو الموقع",
+      "ارفع صورتك واضغط على الشي اللي تبي تعدله",
+      "اكتب التعديل، مثلاً: خلّه أحمر"
+    ],
+    "links": [
+      {
+        "label": "افتح Gemini",
+        "url": "https://gemini.google.com"
+      }
+    ]
+  },
+  {
+    "id": "motn",
+    "name": "Motn 2.0",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-08",
+    "video": "7716928647646448903",
+    "summary": "إعلان فيديو لمشروعك بدون مصمم: صور ومقاطع وموسيقى وصوت من داخل Claude أو ChatGPT.",
+    "steps": [
+      "اربط Motn بـ Claude أو ChatGPT، أو استخدمه من الموقع",
+      "اكتب طلبك: نوع الإعلان ومدته ومقاسه",
+      "عدّل أي جزء بدون ما تعيد من أول"
+    ],
+    "links": [
+      {
+        "label": "افتح Motn",
+        "url": "https://motn.ai"
+      }
+    ]
+  },
+  {
+    "id": "live-translate",
+    "name": "الترجمة الفورية في السماعة",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-08",
+    "video": "7716928321912704257",
+    "summary": "Google Translate يترجم لك كلام اللي قدامك بالعربي في أذنك، مع أي سماعة.",
+    "steps": [
+      "وصّل السماعة بجوالك",
+      "افتح Google Translate واضغط Live translate تحت",
+      "اختر Listening، وحدد لغة المتكلم والعربي"
+    ],
+    "links": [
+      {
+        "label": "حمّل Google Translate",
+        "url": "https://translate.google.com/intl/ar/about/"
+      }
+    ]
+  },
+  {
+    "id": "safari-notify",
+    "name": "تنبيه نزول السعر في Safari",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-07",
+    "video": "7716568146081074439",
+    "summary": "Safari في iOS 27 يراقب صفحة المنتج وينبهك إذا نزل السعر أو رجع متوفر.",
+    "steps": [
+      "افتح صفحة المنتج في Safari",
+      "اضغط زر القائمة في خانة الرابط",
+      "اختر Notify Me واكتب وش يراقب، مثلاً: Price drops below 300 SAR"
+    ],
+    "links": []
+  },
+  {
+    "id": "humain-voice",
+    "name": "HUMAIN Voice",
+    "category": "ai",
+    "free": true,
+    "date": "2026-12-07",
+    "video": "7716537640237010183",
+    "summary": "أول صوت ذكاء اصطناعي سعودي يتكلم باللهجة: نجدي وحجازي وخليجي.",
+    "steps": [
+      "ادخل الموقع، تجربه بدون تسجيل",
+      "اكتب النص واختر الصوت",
+      "الباقة المجانية فيها تقريباً ١٥ ألف حرف"
+    ],
+    "links": [
+      {
+        "label": "افتح HUMAIN Voice",
+        "url": "https://voice.humain.com"
+      }
+    ]
+  },
+  {
+    "id": "unity",
+    "name": "Unity مع Claude Code",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-06",
+    "video": "7716240598449130760",
+    "summary": "تسوي لعبتك بنفسك: Claude Code يكتبها داخل Unity بالطريقة الجديدة (Unity CLI).",
+    "steps": [
+      "حمّل Unity Hub، ويركّب Unity CLI بنفسه",
+      "افتح مشروعك في Unity وركّب حزمة Unity Pipeline",
+      "افتح Claude Code في مجلد المشروع واطلب لعبتك"
+    ],
+    "links": [
+      {
+        "label": "حمّل Unity",
+        "url": "https://unity.com/download"
+      },
+      {
+        "label": "الشرح الرسمي",
+        "url": "https://docs.unity.com/en-us/unity-cli"
+      }
+    ]
+  },
+  {
+    "id": "watch",
+    "name": "Watch: كلود يشوف الفيديو",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-06",
+    "video": "7716191774640803080",
+    "summary": "Claude يشوف أي فيديو من YouTube أو TikTok ويجاوبك عنه.",
+    "steps": [
+      "في Claude Code اكتب: /plugin marketplace add bradautomates/claude-video",
+      "بعدها: /plugin install watch@claude-video",
+      "استخدمه: /watch ورابط الفيديو وسؤالك"
+    ],
+    "code": [
+      "/plugin marketplace add bradautomates/claude-video",
+      "/plugin install watch@claude-video"
+    ],
+    "links": [
+      {
+        "label": "صفحة الأداة",
+        "url": "https://github.com/bradautomates/claude-video"
+      }
+    ]
+  },
+  {
+    "id": "cartoon",
+    "name": "أدوات الكرتون",
+    "category": "ai",
+    "free": false,
+    "date": "2026-12-06",
+    "video": "7716185394932485383",
+    "summary": "تسوي مقطع كرتوني بدون رسم: حركتك على شخصية كرتونية، أو مقطع كامل من فكرة.",
+    "steps": [
+      "Viggle: صوّر نفسك ويحط حركتك على أي شخصية",
+      "Flova: اكتب فكرتك أو ارفع صورة ويطلع مقطع كرتوني",
+      "حط علامة «محتوى ذكاء اصطناعي» قبل النشر"
+    ],
+    "links": [
+      {
+        "label": "Viggle",
+        "url": "https://viggle.ai"
+      },
+      {
+        "label": "Flova",
+        "url": "https://www.flova.ai/en/"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-saver",
+    "name": "بوت تحميل تيك توك",
+    "category": "mine",
+    "free": true,
+    "date": "2026-12-04",
+    "video": "7715403469657623815",
+    "summary": "تحمّل مقاطع تيك توك بدون العلامة المائية من تيليقرام، بدون برامج.",
+    "steps": [
+      "انسخ رابط المقطع من تيك توك",
+      "أرسله للبوت في تيليقرام",
+      "حمّل الفيديو نظيف. للمحتوى المسموح بتنزيله فقط"
+    ],
+    "links": [
+      {
+        "label": "افتح البوت",
+        "url": "https://t.me/AZ_TikTokSaver_bot"
+      }
+    ]
+  },
+  {
+    "id": "whatsapp-schedule",
+    "name": "جدولة رسايل الواتساب",
+    "category": "tips",
+    "free": true,
+    "date": "2026-12-03",
+    "video": "7715041401146313992",
+    "summary": "تكتب الرسالة الحين وتوصل بالوقت اللي تبيه، حتى لو جوالك طافي.",
+    "steps": [
+      "اكتب رسالتك",
+      "اضغط مطوّل على زر الإرسال",
+      "اختر اليوم والساعة (لين ١٤ يوم). ما طلعت لك؟ حدّث واتساب"
+    ],
+    "links": []
+  },
+  {
+    "id": "canva-claude",
+    "name": "كانفا داخل كلود",
+    "category": "claude",
+    "free": true,
+    "date": "2026-12-01",
+    "video": "7714302070760672530",
+    "summary": "تطلب التصميم من كلود وتكمل عليه في كانفا بنفس الشاشة، حتى بالمجاني.",
+    "steps": [
+      "افتح كلود من الكمبيوتر",
+      "ادخل على الموصّلات (Connectors) واكتب Canva",
+      "اضغط ربط، واطلب تصميمك"
+    ],
+    "links": [
+      {
+        "label": "افتح Claude",
+        "url": "https://claude.ai"
+      }
+    ]
+  },
+  {
+    "id": "fake-skills",
+    "name": "احمِ نفسك من المهارات المزيفة",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-30",
+    "video": "7713937967215021320",
+    "summary": "نسخ مزيفة من مهارات كلود فيها فايروس. ثلاث طرق تحمي فيها نفسك.",
+    "steps": [
+      "نزّل من حساب المطوّر الأصلي، وابعد عن أي نسخة «محسّنة»",
+      "لا تغرك النجوم، ممكن تكون مشتراة",
+      "افتح الملفات قبل التثبيت: مهارة فيها ملف .exe؟ لا تثبتها"
+    ],
+    "links": []
+  },
+  {
+    "id": "ui-moments",
+    "name": "UI Moments",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-29",
+    "video": "7713632845050219783",
+    "summary": "٣٢٥ حركة جاهزة لموقعك، تلعب فيها من المتصفح وتنسخ البرومبت لكلود كود.",
+    "steps": [
+      "افتح الموقع واختر الحركة",
+      "اضغط Copy prompt",
+      "الصقه في Claude Code وقل له: حط هالحركة في موقعي"
+    ],
+    "links": [
+      {
+        "label": "افتح UI Moments",
+        "url": "https://guanmo-ai.github.io/ui-moments"
+      }
+    ]
+  },
+  {
+    "id": "buildwithclaude",
+    "name": "Build with Claude",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-29",
+    "video": "7713617314469530898",
+    "summary": "موقع فيه أكثر من ١٠ آلاف مهارة لكلود، تدور فيه باللي تبيه.",
+    "steps": [
+      "اكتب وش تبي، مثلاً: تصميم",
+      "افتح المهارة وانسخ أمر التثبيت",
+      "شغّله في الترمنال. اقرأ المصدر قبل أي تثبيت"
+    ],
+    "links": [
+      {
+        "label": "افتح الموقع",
+        "url": "https://buildwithclaude.com"
+      }
+    ]
+  },
+  {
+    "id": "genie-4",
+    "name": "Genie 4 من قوقل",
+    "category": "ai",
+    "free": false,
+    "date": "2026-11-28",
+    "video": "7713265867282320660",
+    "summary": "تكتب وصف وتسوي لك عالم كامل تمشي فيه، وتغيّر فيه وأنت داخله.",
+    "steps": [
+      "متاحة لمشتركين Google AI Ultra",
+      "افتحها من المتصفح واكتب وصف عالمك",
+      "وأنت داخله اكتب: خلّها تمطر، أو حط شخصية"
+    ],
+    "links": [
+      {
+        "label": "صفحة Genie 4",
+        "url": "https://deepmind.google/models/genie/"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-dots",
+    "name": "Dots في ChatGPT",
+    "category": "ai",
+    "free": false,
+    "date": "2026-11-28",
+    "video": "7713263885695847701",
+    "summary": "موظف يشتغل عنك ٢٤ ساعة: عنده كمبيوتر ومتصفح ويرتبط بآلاف التطبيقات.",
+    "steps": [
+      "حدّث تطبيق ChatGPT (ينزل لمشتركين Plus بالتدريج)",
+      "سوِّ الدوت حقك من الجوال أو الكمبيوتر",
+      "أعطه هدف، مثلاً: راجع تقويمي كل صباح"
+    ],
+    "links": [
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "claude-excel",
+    "name": "كلود يسوي ملف إكسل",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-27",
+    "video": "7712805228780735765",
+    "summary": "ملف إكسل كامل بالمعادلات والرسم البياني من جملة وحدة، حتى بالمجاني.",
+    "steps": [
+      "افتح كلود",
+      "قل «ملف إكسل» بالاسم، مثلاً: ملف إكسل لميزانيتي الشهرية",
+      "ما طلع ملف؟ فعّل إنشاء الملفات من الإعدادات"
+    ],
+    "links": [
+      {
+        "label": "افتح Claude",
+        "url": "https://claude.ai"
+      }
+    ]
+  },
+  {
+    "id": "claude-apps",
+    "name": "كلود يسوي برنامج على جهازك",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-27",
+    "video": "7712802954624896277",
+    "summary": "تطلب برنامج بجملة، ويصير له أيقونة ونافذة مثل أي برنامج على الماك والويندوز.",
+    "steps": [
+      "حمّل تطبيق كلود للماك أو الويندوز",
+      "اطلب البرنامج، مثلاً: مؤقت مذاكرة في شريط القوائم",
+      "اضغط اسمه واختر Install as app"
+    ],
+    "links": [
+      {
+        "label": "حمّل تطبيق Claude",
+        "url": "https://claude.ai/download"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-space",
+    "name": "Space في ChatGPT",
+    "category": "ai",
+    "free": false,
+    "date": "2026-11-26",
+    "video": "7712426007180905749",
+    "summary": "صفحات وعروض تفاعلية تحدّث نفسها، وتشتغل عليها مع فريقك.",
+    "steps": [
+      "لمشتركين Plus",
+      "تلقاها في القائمة الجانبية مكان المكتبة",
+      "اربطها بتطبيقاتك عشان تتحدث أول بأول"
+    ],
+    "links": [
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "how-i-make",
+    "name": "كيف أسوي مقاطعي بالذكاء الاصطناعي",
+    "category": "claude",
+    "free": false,
+    "date": "2026-11-25",
+    "video": "7712008643234876693",
+    "summary": "الطريقة كاملة: كلود كود للسكربت والمشاهد، وElevenLabs للصوت، وHyperFrames للفيديو.",
+    "steps": [
+      "Claude Code يدوّر على الأداة ويكتب السكربت",
+      "الصوت من ElevenLabs، وتصحح أي كلمة غلط",
+      "HyperFrames يحوّل المشاهد لفيديو عمودي"
+    ],
+    "links": [
+      {
+        "label": "Claude Code",
+        "url": "https://claude.com/product/claude-code"
+      },
+      {
+        "label": "ElevenLabs",
+        "url": "https://elevenlabs.io"
+      },
+      {
+        "label": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes"
+      }
+    ]
+  },
+  {
+    "id": "signudoc",
+    "name": "SignuDoc بديل DocuSign",
+    "category": "ai",
+    "free": true,
+    "date": "2026-11-23",
+    "video": "7711421987079392518",
+    "summary": "توقيع العقود مجاناً ومفتوح المصدر: ترفع PDF، تحط خانات التوقيع، وترسل الرابط.",
+    "steps": [
+      "افتح صفحة المشروع واضغط Deploy",
+      "يتركب على حسابك في Vercel بضغطة",
+      "المجاني يكفي قرابة ٢٥٠ مستند بالشهر"
+    ],
+    "links": [
+      {
+        "label": "صفحة المشروع",
+        "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
+      }
+    ]
+  },
+  {
+    "id": "live-dictation",
+    "name": "Live Dictation في ChatGPT",
+    "category": "ai",
+    "free": true,
+    "date": "2026-11-21",
+    "video": "7710645413757324545",
+    "summary": "ChatGPT يكتب كلامك وأنت تتكلم، بدون حد العشر دقايق.",
+    "steps": [
+      "افتح ChatGPT",
+      "اضغط أيقونة المايك جنب خانة الكتابة",
+      "ابدأ تتكلم، والنص يطلع أول بأول"
+    ],
+    "links": [
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-gif",
+    "name": "GIF من ChatGPT",
+    "category": "ai",
+    "free": true,
+    "date": "2026-11-18",
+    "video": "7709531533761088789",
+    "summary": "صور متحركة من جملة وحدة، أو من صورتك أو رسمتك.",
+    "steps": [
+      "افتح ChatGPT",
+      "اكتب: سوّ لي GIF لـ… أو ارفع صورة",
+      "تحكم بالسرعة وعدّل كل لقطة"
+    ],
+    "links": [
+      {
+        "label": "افتح ChatGPT",
+        "url": "https://chatgpt.com"
+      }
+    ]
+  },
+  {
+    "id": "location-history",
+    "name": "جوالك يعرف وين كنت",
+    "category": "tips",
+    "free": true,
+    "date": "2026-11-18",
+    "video": "7709527708903968020",
+    "summary": "الآيفون والأندرويد يسجلون الأماكن اللي تروحها. هنا تشوفها وتمسحها.",
+    "steps": [
+      "آيفون: الإعدادات ← الخصوصية والأمن ← خدمات الموقع ← خدمات النظام ← المواقع المهمة",
+      "اضغط مسح السجل، أو طفّها",
+      "أندرويد: قوقل ماب ← صورتك ← المخطط الزمني ← الإعدادات"
+    ],
+    "links": []
+  },
+  {
+    "id": "gemini-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "category": "ai",
+    "free": true,
+    "date": "2026-11-18",
+    "video": "7709476103546572053",
+    "summary": "ذكاء قوقل الجديد داخل البحث: يفهم سؤالك حتى لو فيه أخطاء، ويرتب لك الجواب.",
+    "steps": [
+      "اسأل قوقل مثل ما تتكلم",
+      "في تطبيق Gemini يكتب إيميلاتك ويقارن المنتجات",
+      "اربطه بـ Gmail وDrive عشان يجيب من ملفاتك"
+    ],
+    "links": [
+      {
+        "label": "افتح Gemini",
+        "url": "https://gemini.google.com"
+      }
+    ]
+  },
+  {
+    "id": "automation",
+    "name": "أتمتة شغلك مع Claude",
+    "category": "claude",
+    "free": false,
+    "date": "2026-11-17",
+    "video": "7709197251553578260",
+    "summary": "تربط تطبيقاتك ببعض، والشغل المتكرر يمشي بروحه وأنت نايم.",
+    "steps": [
+      "افتح كلود ← الموصّلات، واختر Zapier أو Make",
+      "سجّل دخولك",
+      "قل له بالكلام وش يسوي، مثلاً: كل طلب جديد احفظه وذكّرني"
+    ],
+    "links": [
+      {
+        "label": "Zapier",
+        "url": "https://zapier.com"
+      },
+      {
+        "label": "Make",
+        "url": "https://www.make.com"
+      }
+    ]
+  },
+  {
+    "id": "connect-social",
+    "name": "اربط تيك توك بـ Claude",
+    "category": "claude",
+    "free": false,
+    "date": "2026-11-17",
+    "video": "7709147058095082772",
+    "summary": "كلود يقرأ أرقام حسابك ويحللها ويجدول منشوراتك.",
+    "steps": [
+      "افتح كلود ← الإعدادات ← الموصّلات ← تصفّح",
+      "اكتب Metricool أو Windsor واضغط ربط",
+      "اسأله: وش أفضل مقطع نزلته هالشهر؟"
+    ],
+    "links": [
+      {
+        "label": "Metricool",
+        "url": "https://metricool.com"
+      },
+      {
+        "label": "Windsor.ai",
+        "url": "https://windsor.ai"
+      }
+    ]
+  },
+  {
+    "id": "content-skills",
+    "name": "٧ مهارات تيك توك لكلود",
+    "category": "claude",
+    "free": true,
+    "date": "2026-11-17",
+    "video": "7709106589793324308",
+    "summary": "مهارات مجانية تخلي Claude يكتب لك هوكات وسكربتات تيك توك.",
+    "steps": [
+      "افتح صفحة المهارات",
+      "حمّلها وركّبها في Claude Code",
+      "اطلب: اكتب لي هوك لمقطعي الجاي"
+    ],
+    "links": [
+      {
+        "label": "صفحة المهارات",
+        "url": "https://github.com/vyralcontent/content-skills"
+      }
+    ]
+  }
 ]
